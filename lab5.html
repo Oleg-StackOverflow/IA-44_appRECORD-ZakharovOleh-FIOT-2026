@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №5 — Звіти з лабораторних робіт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка звіту -->
+    <header class="header">
+        <div class="header__text">
+            <h1>Звіти з лабораторних робіт<br>
+                з дисципліни «WEB-орієнтовані технології. Frontend розробки»</h1>
+            <p class="header__student">Виконавець: студент групи <b>ІА-44</b> Захаров Олег</p>
+        </div>
+        <img src="images/photo.jpg" alt="Фото студента" class="header__photo" width="120" height="150">
+    </header>
+
+    <!-- Навігація по лабораторних роботах -->
+    <nav class="labs">
+        <a href="index.html" class="labs__item">Лабораторна робота №1</a>
+        <a href="lab2.html" class="labs__item">Лабораторна робота №2</a>
+        <a href="lab3.html" class="labs__item">Лабораторна робота №3</a>
+        <a href="lab4.html" class="labs__item">Лабораторна робота №4</a>
+        <a href="lab5.html" class="labs__item labs__item--active">Лабораторна робота №5</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №6</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №7</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №8</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №9</a>
+    </nav>
+
+    <div class="layout">
+
+        <!-- Меню лабораторної роботи -->
+        <aside class="menu">
+            <a href="#topic" class="menu__item">Тема. Мета. Місце розташування сайтів, звіту</a>
+            <a href="#t1-1" class="menu__item">Завдання 1. 1.1 Об'єкт</a>
+            <a href="#t1-2" class="menu__item menu__item--sub">1.2 Методи об'єкта</a>
+            <a href="#t1-3" class="menu__item menu__item--sub">1.3 Масив об'єктів</a>
+            <a href="#t1-4" class="menu__item menu__item--sub">1.4 Деструктуризація</a>
+            <a href="#t1-5" class="menu__item menu__item--sub">1.5 Callback-функції</a>
+            <a href="#t1-6" class="menu__item menu__item--sub">1.6 Стрілочні функції</a>
+            <a href="#t1-7" class="menu__item menu__item--sub">1.7 Стрілочні функції як колбеки</a>
+            <a href="#t1-8" class="menu__item menu__item--sub">1.8 Перебираючі методи</a>
+            <a href="#task2" class="menu__item">Завдання №2</a>
+            <a href="#conclusions" class="menu__item">Висновки</a>
+        </aside>
+
+        <!-- Місце виведення інформації -->
+        <main class="content">
+
+            <section id="topic" class="block">
+                <h2>Лабораторна робота №5</h2>
+
+                <h3>Тема</h3>
+                <p>Об'єкт. Методи об'єкта. Масив об'єктів. Деструктуризація об'єктів. Callback. Стрілочні функції. Стрілочні функції як колбеки. Перебираючі методи масиву.</p>
+
+                <h3>Мета</h3>
+                <p>Придбати практичні навички роботи з об'єктами, методами об'єктів, масивами об'єктів, деструктуризацією об'єктів, callback-функціями, стрілочними функціями, стрілочними функціями як колбеками, перебираючими методами масиву.</p>
+
+                <h3>Місце розташування</h3>
+                <table class="links-table">
+                    <tr>
+                        <th rowspan="2">Власний WEB-застосунок MODHUB</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/IA-44_appWEB-ZakharovOleh-FIOT-2026" target="_blank">github.com/Oleg-StackOverflow/IA-44_appWEB-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026/" target="_blank">oleg-stackoverflow.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">Звітний HTML-документ</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/IA-44_appRECORD-ZakharovOleh-FIOT-2026" target="_blank">github.com/Oleg-StackOverflow/IA-44_appRECORD-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/IA-44_appRECORD-ZakharovOleh-FIOT-2026/" target="_blank">oleg-stackoverflow.github.io/IA-44_appRECORD-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">WEB-застосунок з завданнями</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/LR_IA-44_Zakharov" target="_blank">github.com/Oleg-StackOverflow/LR_IA-44_Zakharov</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/LR_IA-44_Zakharov/" target="_blank">oleg-stackoverflow.github.io/LR_IA-44_Zakharov</a></td>
+                    </tr>
+                </table>
+
+                <h3>Варіант</h3>
+                <p>Номер у списку групи — 6, тому виконано варіант 6.</p>
+                <table class="theory-table">
+                    <thead><tr><th>Підтема</th><th>Завдання</th></tr></thead>
+                    <tbody>
+                        <tr><td>1.1 Об'єкт</td><td>6, 8</td></tr>
+                        <tr><td>1.2 Методи об'єкта</td><td>2, 6</td></tr>
+                        <tr><td>1.3 Масив об'єктів</td><td>6, 9</td></tr>
+                        <tr><td>1.4 Деструктуризація</td><td>3, 6, 9</td></tr>
+                        <tr><td>1.5 Callback-функції</td><td>6, 10</td></tr>
+                        <tr><td>1.6 Стрілочні функції</td><td>1, 6</td></tr>
+                        <tr><td>1.7 Стрілочні функції як колбеки</td><td>3, 6, 9</td></tr>
+                        <tr><td>1.8 Перебираючі методи</td><td>3, 6, 9</td></tr>
+                    </tbody>
+                </table>
+                <p>Код записано у файлі <code>js/lesson-5.js</code>, який підключено до <code>index.html</code> репозиторію з завданнями. Кожне завдання оформлене окремою функцією і запускається кнопкою на сторінці. Умова завдання записана коментарем над кодом.</p>
+                <pre><code>&lt;script src="js/lesson-4.js"&gt;&lt;/script&gt;
+&lt;script src="js/lesson-5.js"&gt;&lt;/script&gt;</code></pre>
+            </section>
+
+            <section id="t1-1" class="block">
+                <h2>Завдання 1. 1.1 Об'єкт</h2>
+
+                <h3>Завдання 6. Додавання властивостей об'єкта</h3>
+                <pre><code>// =====================================================================
+// 1.1.6. Підтема «Об'єкт». Завдання 6. Додавання властивостей об'єкта
+// Створіть об'єкт teacher, який містить ім'я, прізвище та посаду
+// викладача. Додайте до об'єкта властивості department (кафедра),
+// experience (стаж роботи) та email. Виведіть оновлений об'єкт.
+// =====================================================================
+
+function objectTask6() {
+    const teacher = {
+        firstName: 'Олена',
+        lastName: 'Коваленко',
+        position: 'доцент',
+    };
+
+    console.log('Початковий об\'єкт:', { ...teacher });
+
+    teacher.department = 'Кафедра інформатики та програмної інженерії';
+    teacher.experience = 12;
+    teacher.email = 'o.kovalenko@kpi.ua';
+
+    console.log('Оновлений об\'єкт:', teacher);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.1.6-console.png" alt="Завдання 1.1.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 1 — Завдання 1.1.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 8. Динамічний доступ до властивостей</h3>
+                <pre><code>// =====================================================================
+// 1.1.8. Підтема «Об'єкт». Завдання 8. Динамічний доступ до властивостей
+// Створіть об'єкт employee із властивостями name, position, salary.
+// Створіть змінну propertyName, значенням якої буде назва однієї
+// з властивостей об'єкта. Отримайте значення відповідної властивості,
+// використовуючи квадратні дужки.
+// =====================================================================
+
+function objectTask8() {
+    const employee = {
+        name: 'Андрій Мельник',
+        position: 'frontend-розробник',
+        salary: 45000,
+    };
+
+    let propertyName = 'position';
+    console.log(`employee["${propertyName}"] = ${employee[propertyName]}`);
+
+    // та сама змінна — інша властивість
+    propertyName = 'salary';
+    console.log(`employee["${propertyName}"] = ${employee[propertyName]}`);
+
+    // перебір усіх властивостей через змінну
+    for (const key in employee) {
+        console.log(`${key}: ${employee[key]}`);
+    }
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.1.8-console.png" alt="Завдання 1.1.8, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 2 — Завдання 1.1.8, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-2" class="block">
+                <h2>Завдання 1. 1.2 Методи об'єкта</h2>
+
+                <h3>Завдання 2. Отримання значень властивостей</h3>
+                <pre><code>// =====================================================================
+// 1.2.2. Підтема «Методи об'єкта». Завдання 2. Отримання значень властивостей
+// Створіть об'єкт product із властивостями title, category, price,
+// quantity. Використовуючи метод Object.values(), отримайте масив усіх
+// значень властивостей об'єкта. Виведіть результат у консоль.
+// =====================================================================
+
+function methodsTask2() {
+    const product = {
+        title: 'Механічна клавіатура',
+        category: 'Периферія',
+        price: 3200,
+        quantity: 14,
+    };
+
+    const values = Object.values(product);
+    console.log('Значення властивостей product:', values);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.2.2-console.png" alt="Завдання 1.2.2, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 3 — Завдання 1.2.2, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 6. Перевірка наявності власної властивості</h3>
+                <pre><code>// =====================================================================
+// 1.2.6. Підтема «Методи об'єкта». Завдання 6. Перевірка наявності власної властивості
+// Створіть об'єкт user із властивостями name, email, phone.
+// За допомогою методу Object.hasOwn() перевірте наявність властивостей
+// email, password та phone. Виведіть результати перевірки.
+// =====================================================================
+
+function methodsTask6() {
+    const user = {
+        name: 'Марія',
+        email: 'maria@example.com',
+        phone: '+380671234567',
+    };
+
+    const keysToCheck = ['email', 'password', 'phone'];
+
+    for (const key of keysToCheck) {
+        const result = Object.hasOwn(user, key);
+        console.log(`Властивість "${key}": ${result ? 'є' : 'немає'} (${result})`);
+    }
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.2.6-console.png" alt="Завдання 1.2.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 4 — Завдання 1.2.6, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-3" class="block">
+                <h2>Завдання 1. 1.3 Масив об'єктів</h2>
+
+                <h3>Завдання 6. Оновлення властивості об'єкта в масиві</h3>
+                <pre><code>// =====================================================================
+// 1.3.6. Підтема «Масив об'єктів». Завдання 6. Оновлення властивості об'єкта в масиві
+// Створіть масив студентів із властивостями id, name, grade.
+// Знайдіть студента з визначеним id за допомогою циклу for та змініть
+// його оцінку. Виведіть оновлений масив.
+// =====================================================================
+
+function arrayTask6() {
+    const students = [
+        { id: 1, name: 'Олена', grade: 87 },
+        { id: 2, name: 'Андрій', grade: 74 },
+        { id: 3, name: 'Марія', grade: 91 },
+        { id: 4, name: 'Іван', grade: 65 },
+    ];
+
+    const searchId = 2;
+    const newGrade = 82;
+
+    for (let i = 0; i &lt; students.length; i++) {
+        if (students[i].id === searchId) {
+            console.log(`Студент з id ${searchId}: ${students[i].name}, оцінка ${students[i].grade} → ${newGrade}`);
+            students[i].grade = newGrade;
+            break;
+        }
+    }
+
+    console.log('Оновлений масив:', students);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.3.6-console.png" alt="Завдання 1.3.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 5 — Завдання 1.3.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 9. Пошук найдорожчого товару</h3>
+                <pre><code>// =====================================================================
+// 1.3.9. Підтема «Масив об'єктів». Завдання 9. Пошук найдорожчого товару
+// Створіть масив із п'яти об'єктів товарів. Кожен об'єкт повинен
+// містити id, name та price. За допомогою циклу знайдіть найдорожчий
+// товар і виведіть його назву та ціну.
+// =====================================================================
+
+function arrayTask9() {
+    const products = [
+        { id: 1, name: 'Миша', price: 650 },
+        { id: 2, name: 'Монітор', price: 7400 },
+        { id: 3, name: 'Навушники', price: 2100 },
+        { id: 4, name: 'Відеокарта', price: 18900 },
+        { id: 5, name: 'Клавіатура', price: 3200 },
+    ];
+
+    let mostExpensive = products[0];
+
+    for (const product of products) {
+        if (product.price &gt; mostExpensive.price) {
+            mostExpensive = product;
+        }
+    }
+
+    console.log(`Найдорожчий товар: ${mostExpensive.name}, ціна ${mostExpensive.price} грн`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.3.9-console.png" alt="Завдання 1.3.9, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 6 — Завдання 1.3.9, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-4" class="block">
+                <h2>Завдання 1. 1.4 Деструктуризація</h2>
+
+                <h3>Завдання 3. Значення за замовчуванням</h3>
+                <pre><code>// =====================================================================
+// 1.4.3. Підтема «Деструктуризація об'єктів». Завдання 3. Значення за замовчуванням
+// Створіть об'єкт product, який містить властивості name та price,
+// але не містить властивості discount. Виконайте деструктуризацію та
+// задайте для discount значення за замовчуванням 0. Виведіть назву
+// товару, ціну та знижку.
+// =====================================================================
+
+function destructuringTask3() {
+    const product = {
+        name: 'Ігрова гарнітура',
+        price: 2499,
+    };
+
+    const { name, price, discount = 0 } = product;
+
+    console.log(`Товар: ${name}`);
+    console.log(`Ціна: ${price} грн`);
+    console.log(`Знижка: ${discount}%`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.4.3-console.png" alt="Завдання 1.4.3, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 7 — Завдання 1.4.3, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 6. Деструктуризація об'єктів у масиві</h3>
+                <pre><code>// =====================================================================
+// 1.4.6. Підтема «Деструктуризація об'єктів». Завдання 6. Деструктуризація об'єктів у масиві
+// Створіть масив books, який містить три об'єкти книг із властивостями
+// title, author, year. Використовуючи деструктуризацію масиву та
+// об'єктів, отримайте назви перших двох книг і прізвище автора першої книги.
+// =====================================================================
+
+function destructuringTask6() {
+    const books = [
+        { title: 'Кайдашева сім\'я', author: 'Іван Нечуй-Левицький', year: 1879 },
+        { title: 'Тигролови', author: 'Іван Багряний', year: 1944 },
+        { title: 'Місто', author: 'Валер\'ян Підмогильний', year: 1928 },
+    ];
+
+    // перший і другий елементи масиву — одразу розбираємо на властивості
+    const [{ title: firstTitle, author: firstAuthor }, { title: secondTitle }] = books;
+
+    // автор записаний як «Ім'я Прізвище», прізвище — другий елемент
+    const [, authorLastName] = firstAuthor.split(' ');
+
+    console.log(`Перша книга: ${firstTitle}`);
+    console.log(`Друга книга: ${secondTitle}`);
+    console.log(`Прізвище автора першої книги: ${authorLastName}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.4.6-console.png" alt="Завдання 1.4.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 8 — Завдання 1.4.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 9. Деструктуризація вкладених властивостей із перейменуванням</h3>
+                <pre><code>// =====================================================================
+// 1.4.9. Підтема «Деструктуризація об'єктів». Завдання 9. Деструктуризація вкладених властивостей із перейменуванням
+// Створіть об'єкт company, який містить назву компанії та вкладений
+// об'єкт director із властивостями firstName, lastName, position.
+// Використовуючи деструктуризацію, отримайте назву компанії та
+// перейменуйте firstName на directorName. Виведіть отримані значення.
+// =====================================================================
+
+function destructuringTask9() {
+    const company = {
+        name: 'GameForge Studio',
+        director: {
+            firstName: 'Олександр',
+            lastName: 'Бондар',
+            position: 'CEO',
+        },
+    };
+
+    const {
+        name: companyName,
+        director: { firstName: directorName },
+    } = company;
+
+    console.log(`Компанія: ${companyName}`);
+    console.log(`Директор: ${directorName}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.4.9-console.png" alt="Завдання 1.4.9, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 9 — Завдання 1.4.9, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-5" class="block">
+                <h2>Завдання 1. 1.5 Callback-функції</h2>
+
+                <h3>Завдання 6. Імітація отримання даних користувача</h3>
+                <pre><code>// =====================================================================
+// 1.5.6. Підтема «Callback». Завдання 6. Імітація отримання даних користувача
+// Створіть функцію getUser(), яка за допомогою setTimeout() імітує
+// отримання даних користувача через 2 секунди. Після завершення затримки
+// функція повинна викликати callback та передати йому об'єкт користувача
+// з властивостями name та email.
+// =====================================================================
+
+function callbackTask6() {
+    function getUser(callback) {
+        console.log('Завантаження даних користувача...');
+
+        setTimeout(function () {
+            const user = {
+                name: 'Іван Петренко',
+                email: 'ivan.petrenko@example.com',
+            };
+            callback(user);
+        }, 2000);
+    }
+
+    function showUser(user) {
+        console.log(`Дані отримано: ${user.name}, ${user.email}`);
+    }
+
+    getUser(showUser);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.5.6-console.png" alt="Завдання 1.5.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 10 — Завдання 1.5.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 10. Реєстрація користувача з використанням двох callback</h3>
+                <pre><code>// =====================================================================
+// 1.5.10. Підтема «Callback». Завдання 10. Реєстрація користувача з використанням двох callback
+// Створіть функцію registerUser(), яка приймає об'єкт користувача,
+// функцію успішної реєстрації onSuccess та функцію помилки onError.
+// Перевірте, чи містить користувач ім'я та email. Якщо обидва значення
+// наявні, викличте onSuccess, інакше — onError. Перевірте роботу функції
+// з коректними та некоректними даними.
+// =====================================================================
+
+function callbackTask10() {
+    function registerUser(user, onSuccess, onError) {
+        if (user.name &amp;&amp; user.email) {
+            onSuccess(user);
+        } else {
+            onError(user);
+        }
+    }
+
+    function onSuccess(user) {
+        console.log(`Реєстрація успішна: ${user.name} (${user.email})`);
+    }
+
+    function onError(user) {
+        const missing = [];
+        if (!user.name) missing.push('ім\'я');
+        if (!user.email) missing.push('email');
+        console.log(`Помилка реєстрації: не вказано ${missing.join(' та ')}`);
+    }
+
+    registerUser({ name: 'Олена', email: 'olena@example.com' }, onSuccess, onError);
+    registerUser({ name: 'Андрій', email: '' }, onSuccess, onError);
+    registerUser({ email: 'test@example.com' }, onSuccess, onError);
+    registerUser({}, onSuccess, onError);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.5.10-console.png" alt="Завдання 1.5.10, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 11 — Завдання 1.5.10, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-6" class="block">
+                <h2>Завдання 1. 1.6 Стрілочні функції</h2>
+
+                <h3>Завдання 1. Перетворення звичайної функції на стрілочну</h3>
+                <pre><code>// =====================================================================
+// 1.6.1. Підтема «Стрілочні функції». Завдання 1. Перетворення звичайної функції на стрілочну
+// Створіть звичайну функцію greeting(), яка приймає ім'я користувача та
+// повертає привітання. Перепишіть цю функцію у вигляді стрілочної
+// функції. Порівняйте обидва варіанти та перевірте результат.
+// =====================================================================
+
+function arrowTask1() {
+    // звичайна функція
+    function greeting(name) {
+        return `Привіт, ${name}!`;
+    }
+
+    // та сама функція у вигляді стрілочної
+    const greetingArrow = name =&gt; `Привіт, ${name}!`;
+
+    console.log('Звичайна функція:', greeting('Марія'));
+    console.log('Стрілочна функція:', greetingArrow('Марія'));
+    console.log('Результати однакові:', greeting('Марія') === greetingArrow('Марія'));
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.6.1-console.png" alt="Завдання 1.6.1, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 12 — Завдання 1.6.1, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 6. Створення функції без параметрів</h3>
+                <pre><code>// =====================================================================
+// 1.6.6. Підтема «Стрілочні функції». Завдання 6. Створення функції без параметрів
+// Створіть стрілочну функцію showDate, яка не приймає параметрів та
+// повертає поточну дату. Використайте об'єкт Date. Виведіть результат
+// у консоль.
+// =====================================================================
+
+function arrowTask6() {
+    const showDate = () =&gt; new Date().toLocaleDateString('uk-UA');
+
+    console.log(`Сьогодні: ${showDate()}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.6.6-console.png" alt="Завдання 1.6.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 13 — Завдання 1.6.6, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-7" class="block">
+                <h2>Завдання 1. 1.7 Стрілочні функції як колбеки</h2>
+
+                <h3>Завдання 3. Форматування тексту</h3>
+                <pre><code>// =====================================================================
+// 1.7.3. Підтема «Стрілочні функції як колбеки». Завдання 3. Форматування тексту
+// Створіть функцію formatText(), яка приймає текст і функцію
+// форматування. Використовуючи стрілочні функції як callback, реалізуйте
+// перетворення тексту на великі літери, малі літери та видалення зайвих
+// пробілів за допомогою trim().
+// =====================================================================
+
+function arrowCallbackTask3() {
+    function formatText(text, formatter) {
+        return formatter(text);
+    }
+
+    const text = '   Вивчаємо JavaScript   ';
+
+    console.log(`Початковий текст: "${text}"`);
+    console.log(`Великі літери: "${formatText(text, str =&gt; str.toUpperCase())}"`);
+    console.log(`Малі літери: "${formatText(text, str =&gt; str.toLowerCase())}"`);
+    console.log(`Без зайвих пробілів: "${formatText(text, str =&gt; str.trim())}"`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.7.3-console.png" alt="Завдання 1.7.3, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 14 — Завдання 1.7.3, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 6. Отримання значення з поля введення</h3>
+                <pre><code>// =====================================================================
+// 1.7.6. Підтема «Стрілочні функції як колбеки». Завдання 6. Отримання значення з поля введення
+// Створіть HTML-сторінку з текстовим полем input та кнопкою. За допомогою
+// addEventListener() додайте обробник події введення тексту (input).
+// Використайте стрілочну функцію як callback, щоб отримувати та виводити
+// поточне значення поля введення.
+// =====================================================================
+
+function arrowCallbackTask6() {
+    const input = document.querySelector('#lr5-input');
+    const button = document.querySelector('#lr5-button');
+    const output = document.querySelector('#lr5-output');
+
+    input.addEventListener('input', event =&gt; {
+        const value = event.target.value;
+        output.textContent = `Поточне значення: ${value}`;
+        console.log(`input: ${value}`);
+    });
+
+    button.addEventListener('click', () =&gt; {
+        console.log(`Кнопка натиснута, значення поля: "${input.value}"`);
+        input.value = '';
+        output.textContent = 'Поточне значення:';
+    });
+}</code></pre>
+                <p>HTML-розмітка поля (у <code>index.html</code>):</p>
+                <pre><code>&lt;li class="task task--demo"&gt;
+    &lt;span class="task__num task__num--wide"&gt;1.7.6&lt;/span&gt;
+    &lt;div class="task__name"&gt;
+        Завдання 6. Значення з поля введення
+        &lt;div class="demo"&gt;
+            &lt;input type="text" id="lr5-input" placeholder="Почніть вводити текст"&gt;
+            &lt;button type="button" id="lr5-button"&gt;Очистити&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;p class="demo__output" id="lr5-output"&gt;Поточне значення:&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/li&gt;</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.7.6-page.png" alt="Поле введення після набору тексту «Mod»" class="screenshot">
+                    <figcaption>Рис. 15 — Поле введення після набору тексту «Mod»</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/lab5/task-1.7.6-console.png" alt="Завдання 1.7.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 16 — Завдання 1.7.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 9. Використання стрілочної функції з Promise</h3>
+                <pre><code>// =====================================================================
+// 1.7.9. Підтема «Стрілочні функції як колбеки». Завдання 9. Використання стрілочної функції з Promise
+// Створіть об'єкт Promise, який повертає повідомлення "Дані успішно
+// завантажено". За допомогою методу .then() та стрілочної функції
+// отримайте результат виконання Promise і виведіть його в консоль.
+// Додайте обробку помилки за допомогою .catch().
+// =====================================================================
+
+function arrowCallbackTask9() {
+    // isOk показує, чи «завантаження» пройде успішно
+    const loadData = isOk =&gt; new Promise((resolve, reject) =&gt; {
+        setTimeout(() =&gt; {
+            if (isOk) {
+                resolve('Дані успішно завантажено');
+            } else {
+                reject(new Error('Не вдалося завантажити дані'));
+            }
+        }, 500);
+    });
+
+    loadData(true)
+        .then(message =&gt; console.log(`then: ${message}`))
+        .catch(error =&gt; console.log(`catch: ${error.message}`));
+
+    loadData(false)
+        .then(message =&gt; console.log(`then: ${message}`))
+        .catch(error =&gt; console.log(`catch: ${error.message}`));
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.7.9-console.png" alt="Завдання 1.7.9, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 17 — Завдання 1.7.9, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="t1-8" class="block">
+                <h2>Завдання 1. 1.8 Перебираючі методи</h2>
+
+                <h3>Завдання 3. Фільтрація масиву за допомогою filter()</h3>
+                <pre><code>// =====================================================================
+// 1.8.3. Підтема «Перебираючі методи масиву». Завдання 3. Фільтрація масиву за допомогою filter()
+// Створіть масив об'єктів students із властивостями name, age, grade.
+// Використовуючи метод filter(), створіть новий масив студентів, оцінка
+// яких більша або дорівнює 80 балам. Виведіть результат у консоль.
+// =====================================================================
+
+function iterTask3() {
+    const students = [
+        { name: 'Олена', age: 19, grade: 95 },
+        { name: 'Андрій', age: 20, grade: 72 },
+        { name: 'Марія', age: 18, grade: 80 },
+        { name: 'Іван', age: 21, grade: 61 },
+        { name: 'Софія', age: 19, grade: 88 },
+    ];
+
+    const goodStudents = students.filter(student =&gt; student.grade &gt;= 80);
+
+    console.log('Студенти з оцінкою від 80:', goodStudents);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.8.3-console.png" alt="Завдання 1.8.3, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 18 — Завдання 1.8.3, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 6. Перевірка наявності хоча б одного елемента за допомогою some()</h3>
+                <pre><code>// =====================================================================
+// 1.8.6. Підтема «Перебираючі методи масиву». Завдання 6. Перевірка наявності хоча б одного елемента за допомогою some()
+// Створіть масив об'єктів products із властивостями name, price,
+// available. За допомогою методу some() перевірте, чи є в масиві хоча б
+// один товар, який відсутній на складі (available === false). Виведіть
+// результат перевірки.
+// =====================================================================
+
+function iterTask6() {
+    const products = [
+        { name: 'Миша', price: 650, available: true },
+        { name: 'Монітор', price: 7400, available: false },
+        { name: 'Навушники', price: 2100, available: true },
+    ];
+
+    const hasMissing = products.some(product =&gt; product.available === false);
+
+    console.log(`Є товари, відсутні на складі: ${hasMissing}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.8.6-console.png" alt="Завдання 1.8.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 19 — Завдання 1.8.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 9. Перетворення масиву за допомогою flatMap()</h3>
+                <pre><code>// =====================================================================
+// 1.8.9. Підтема «Перебираючі методи масиву». Завдання 9. Перетворення масиву за допомогою flatMap()
+// Створіть масив об'єктів students, кожен із яких містить властивості
+// name та subjects (масив навчальних дисциплін). Використовуючи метод
+// flatMap(), сформуйте один загальний масив усіх навчальних дисциплін
+// студентів. Виведіть отриманий масив.
+// =====================================================================
+
+function iterTask9() {
+    const students = [
+        { name: 'Олена', subjects: ['Математика', 'Фізика'] },
+        { name: 'Андрій', subjects: ['Програмування', 'Англійська мова'] },
+        { name: 'Марія', subjects: ['Бази даних', 'Програмування', 'Дизайн'] },
+    ];
+
+    const allSubjects = students.flatMap(student =&gt; student.subjects);
+    console.log('Усі дисципліни:', allSubjects);
+
+    // без повторів — через Set
+    const uniqueSubjects = [...new Set(allSubjects)];
+    console.log('Без повторів:', uniqueSubjects);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-1.8.9-console.png" alt="Завдання 1.8.9, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 20 — Завдання 1.8.9, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task2" class="block">
+                <h2>Завдання №2</h2>
+                <p>Виконано практичні контрольні завдання 1–12 з методичних вказівок.</p>
+
+                <h3>Завдання 1–2</h3>
+                <pre><code>// =====================================================================
+// 2.1–2.2. Створити об'єкт book із властивостями title, author, year,
+// price. Вивести значення всіх властивостей у консоль.
+// Додати до об'єкта метод, який формує та повертає інформаційний рядок
+// про книгу.
+// =====================================================================
+
+function practiceBook() {
+    const book = {
+        title: 'Чистий код',
+        author: 'Роберт Мартін',
+        year: 2008,
+        price: 650,
+
+        getInfo() {
+            return `«${this.title}», ${this.author}, ${this.year} р. — ${this.price} грн`;
+        },
+    };
+
+    console.log(`title: ${book.title}`);
+    console.log(`author: ${book.author}`);
+    console.log(`year: ${book.year}`);
+    console.log(`price: ${book.price}`);
+    console.log(book.getInfo());
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-2.1-console.png" alt="Завдання 2.1–2.2, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 21 — Завдання 2.1–2.2, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 3–4</h3>
+                <pre><code>// =====================================================================
+// 2.3–2.4. Створити масив із п'яти об'єктів student, кожен з яких містить
+// ім'я, вік та середній бал.
+// Використати деструктуризацію для отримання імені та середнього бала
+// студента.
+// =====================================================================
+
+const practiceStudents = [
+    { name: 'Олена', age: 19, average: 95 },
+    { name: 'Андрій', age: 20, average: 72 },
+    { name: 'Марія', age: 18, average: 100 },
+    { name: 'Іван', age: 21, average: 64 },
+    { name: 'Софія', age: 19, average: 83 },
+];
+
+function practiceStudentsArray() {
+    console.log('Масив студентів:', practiceStudents);
+
+    const { name, average } = practiceStudents[0];
+    console.log(`Перший студент: ${name}, середній бал ${average}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-2.3-console.png" alt="Завдання 2.3–2.4, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 22 — Завдання 2.3–2.4, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 5–6</h3>
+                <pre><code>// =====================================================================
+// 2.5–2.6. Створити функцію, яка приймає два числа та callback-функцію
+// для виконання арифметичної операції.
+// Переписати звичайну функцію обчислення добутку двох чисел у вигляді
+// стрілочної функції.
+// =====================================================================
+
+function practiceFunctions() {
+    function operate(a, b, operation) {
+        return operation(a, b);
+    }
+
+    // звичайна функція добутку
+    function multiply(a, b) {
+        return a * b;
+    }
+
+    // те саме стрілочною функцією
+    const multiplyArrow = (a, b) =&gt; a * b;
+
+    console.log(`operate(12, 4, сума) = ${operate(12, 4, (a, b) =&gt; a + b)}`);
+    console.log(`operate(12, 4, різниця) = ${operate(12, 4, (a, b) =&gt; a - b)}`);
+    console.log(`operate(12, 4, multiply) = ${operate(12, 4, multiply)}`);
+    console.log(`multiplyArrow(12, 4) = ${multiplyArrow(12, 4)}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-2.5-console.png" alt="Завдання 2.5–2.6, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 23 — Завдання 2.5–2.6, вкладка Console</figcaption>
+                </figure>
+
+                <h3>Завдання 7–12</h3>
+                <pre><code>// =====================================================================
+// 2.7–2.12. За допомогою forEach() вивести імена всіх студентів із масиву.
+// За допомогою map() створити новий масив, який містить лише імена.
+// За допомогою filter() відібрати студентів, середній бал яких більший за 80.
+// За допомогою find() знайти студента за заданим ім'ям.
+// За допомогою some() перевірити, чи є в масиві студент із середнім балом 100.
+// За допомогою every() перевірити, чи всі студенти мають середній бал не нижче 60.
+// =====================================================================
+
+function practiceIteration() {
+    console.log('forEach():');
+    practiceStudents.forEach(student =&gt; console.log(`  ${student.name}`));
+
+    const names = practiceStudents.map(student =&gt; student.name);
+    console.log('map():', names);
+
+    const best = practiceStudents.filter(student =&gt; student.average &gt; 80);
+    console.log('filter() — бал &gt; 80:', best);
+
+    const searchName = 'Іван';
+    const found = practiceStudents.find(student =&gt; student.name === searchName);
+    console.log(`find() — ${searchName}:`, found ?? 'не знайдено');
+
+    const hasPerfect = practiceStudents.some(student =&gt; student.average === 100);
+    console.log(`some() — є студент з балом 100: ${hasPerfect}`);
+
+    const allPassed = practiceStudents.every(student =&gt; student.average &gt;= 60);
+    console.log(`every() — усі мають бал від 60: ${allPassed}`);
+}</code></pre>
+                <figure>
+                    <img src="images/lab5/task-2.7-console.png" alt="Завдання 2.7–2.12, вкладка Console" class="screenshot">
+                    <figcaption>Рис. 24 — Завдання 2.7–2.12, вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="conclusions" class="block">
+                <h2>Висновки</h2>
+                <p>У ході лабораторної роботи створено файл <code>lesson-5.js</code> і підключено його до сторінки з завданнями. Виконано 20 завдань варіанта 6 з восьми підтем і 12 практичних контрольних завдань.</p>
+                <p>Під час роботи з об'єктами використано створення літералом, доступ до властивостей через крапку та квадратні дужки (зокрема через змінну з назвою властивості), додавання нових властивостей. З методів об'єкта застосовано <code>Object.values()</code> і <code>Object.hasOwn()</code>, а також власний метод із <code>this</code>.</p>
+                <p>Для масивів об'єктів розглянуто пошук і зміну елемента циклом <code>for</code> та пошук найбільшого значення циклом <code>for...of</code>. Деструктуризація застосована зі значенням за замовчуванням, з перейменуванням, для вкладених об'єктів та для об'єктів усередині масиву.</p>
+                <p>Callback-функції використано для синхронних перевірок (<code>registerUser()</code> з <code>onSuccess</code> і <code>onError</code>) і для асинхронних дій через <code>setTimeout()</code>. Стрілочні функції застосовано як скорочений запис звичайних функцій, як обробники подій <code>addEventListener()</code>, у <code>Promise</code> з <code>.then()</code> і <code>.catch()</code>, а також як аргументи перебираючих методів <code>filter()</code>, <code>some()</code>, <code>flatMap()</code>, <code>forEach()</code>, <code>map()</code>, <code>find()</code>, <code>every()</code>.</p>
+                <p>Перебираючі методи разом зі стрілочними функціями дозволяють обробляти масиви об'єктів коротше й зрозуміліше, ніж звичайні цикли, і не змінюють початковий масив.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Захаров Олег, група ІА-44, ФІОТ</p>
+    </footer>
+
+</body>
+</html>

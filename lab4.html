@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — Звіти з лабораторних робіт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка звіту -->
+    <header class="header">
+        <div class="header__text">
+            <h1>Звіти з лабораторних робіт<br>
+                з дисципліни «WEB-орієнтовані технології. Frontend розробки»</h1>
+            <p class="header__student">Виконавець: студент групи <b>ІА-44</b> Захаров Олег</p>
+        </div>
+        <img src="images/photo.jpg" alt="Фото студента" class="header__photo" width="120" height="150">
+    </header>
+
+    <!-- Навігація по лабораторних роботах -->
+    <nav class="labs">
+        <a href="index.html" class="labs__item">Лабораторна робота №1</a>
+        <a href="lab2.html" class="labs__item">Лабораторна робота №2</a>
+        <a href="lab3.html" class="labs__item">Лабораторна робота №3</a>
+        <a href="lab4.html" class="labs__item labs__item--active">Лабораторна робота №4</a>
+        <a href="lab5.html" class="labs__item">Лабораторна робота №5</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №6</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №7</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №8</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №9</a>
+    </nav>
+
+    <div class="layout">
+
+        <!-- Меню лабораторної роботи -->
+        <aside class="menu">
+            <a href="#topic" class="menu__item">Тема, мета, місце розташування сайту, звіту</a>
+            <a href="#task1" class="menu__item">Завдання №1 №2</a>
+            <a href="#task3" class="menu__item">Завдання №3</a>
+            <a href="#task4" class="menu__item">Завдання №4</a>
+            <a href="#task5" class="menu__item">Завдання №5</a>
+            <a href="#task6" class="menu__item">Завдання №6</a>
+            <a href="#task7" class="menu__item">Завдання №7</a>
+            <a href="#task8" class="menu__item">Завдання №8</a>
+            <a href="#task9" class="menu__item">Завдання №9</a>
+            <a href="#task10" class="menu__item">Завдання №10</a>
+            <a href="#conclusions" class="menu__item">Висновки</a>
+        </aside>
+
+        <!-- Місце виведення інформації -->
+        <main class="content">
+
+            <!-- Тема, мета -->
+            <section id="topic" class="block">
+                <h2>Лабораторна робота №4</h2>
+
+                <h3>Тема</h3>
+                <p>Основи JavaScript у HTML-документі. Шаблонні рядки. Керування порядком обчислень. Масиви. Методи масивів. Функції.</p>
+
+                <h3>Мета</h3>
+                <p>Придбати практичні навички роботи з конструкціями мови JS, масивами та функціями у js-сценаріях. Реалізація програм засобами мови JavaScript.</p>
+
+                <h3>Місце розташування</h3>
+                <table class="links-table">
+                    <tr>
+                        <th rowspan="2">Власний WEB-застосунок MODHUB</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/IA-44_appWEB-ZakharovOleh-FIOT-2026" target="_blank">github.com/Oleg-StackOverflow/IA-44_appWEB-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026/" target="_blank">oleg-stackoverflow.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">Звітний HTML-документ</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/IA-44_appRECORD-ZakharovOleh-FIOT-2026" target="_blank">github.com/Oleg-StackOverflow/IA-44_appRECORD-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/IA-44_appRECORD-ZakharovOleh-FIOT-2026/" target="_blank">oleg-stackoverflow.github.io/IA-44_appRECORD-ZakharovOleh-FIOT-2026</a></td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">WEB-застосунок з завданнями</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/LR_IA-44_Zakharov" target="_blank">github.com/Oleg-StackOverflow/LR_IA-44_Zakharov</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/LR_IA-44_Zakharov/" target="_blank">oleg-stackoverflow.github.io/LR_IA-44_Zakharov</a></td>
+                    </tr>
+                </table>
+
+                <h3>Варіанти</h3>
+                <p>Номер у списку групи — 6 (парний). Завдання №1–6 і №8 виконано для парних номерів, завдання №7 і №9 — за варіантом 6.</p>
+
+                <h3>Структура репозиторію з завданнями</h3>
+<pre><code>LR_IA-44_Zakharov/
+├── index.html        — сторінка з кнопками запуску завдань і календарем
+├── style.css         — стилі
+└── js/
+    └── lesson-4.js   — умови та розв'язки завдань ЛР №4</code></pre>
+                <p>Файл <code>lesson-4.js</code> підключено в кінці <code>index.html</code>. Кожне завдання оформлене як окрема функція, а кнопки на сторінці її запускають. Так <code>prompt()</code> не з'являються одразу під час завантаження.</p>
+<pre><code>&lt;script src="js/lesson-4.js"&gt;&lt;/script&gt;</code></pre>
+<figure>
+                    <img src="images/lab4/tasks-page.png" alt="Рис. 1 — Сторінка WEB-застосунку з завданнями" class="screenshot">
+                    <figcaption>Рис. 1 — Сторінка WEB-застосунку з завданнями</figcaption>
+                </figure>
+            </section>
+
+            <!-- Завдання 1, 2 -->
+            <section id="task1" class="block">
+                <h2>Завдання №1</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 1
+// Збережіть введене значення часу (год:хвил) (використати метод prompt())
+// у змінну hour.
+// Вивести це значення у Console, використовуючи шаблонний рядок.
+// Перевірити до якої чверті години відноситься введене значення.
+// Відповідь вивести за допомогою alert().
+// Наприклад: при введенні 10:30 виведе «Перша чверть години»
+// Підказка: не забудьте зробити ряд перевірок.
+// =====================================================================
+
+function task1() {
+    const hour = prompt('Введіть час у форматі год:хвил (наприклад, 10:30)');
+
+    console.log(`Введене значення: ${hour}`);
+
+    // натиснули «Скасувати» або нічого не ввели
+    if (hour === null || hour.trim() === '') {
+        alert('Значення не введено');
+        return;
+    }
+
+    // перевірка формату: 1-2 цифри, двокрапка, 2 цифри
+    const parts = hour.trim().split(':');
+
+    if (parts.length !== 2 || parts[1].length !== 2) {
+        alert('Неправильний формат. Введіть час як год:хвил');
+        return;
+    }
+
+    const h = Number(parts[0]);
+    const m = Number(parts[1]);
+
+    if (!Number.isInteger(h) || !Number.isInteger(m) || parts[0] === '') {
+        alert('Години та хвилини мають бути цілими числами');
+        return;
+    }
+
+    if (h &lt; 0 || h &gt; 23) {
+        alert('Години мають бути від 0 до 23');
+        return;
+    }
+
+    if (m &lt; 0 || m &gt; 59) {
+        alert('Хвилини мають бути від 0 до 59');
+        return;
+    }
+
+    // чверть години визначаємо за хвилинами
+    let quarter;
+
+    if (m &lt; 15) {
+        quarter = 'Перша чверть години';
+    } else if (m &lt; 30) {
+        quarter = 'Друга чверть години';
+    } else if (m &lt; 45) {
+        quarter = 'Третя чверть години';
+    } else {
+        quarter = 'Четверта чверть години';
+    }
+
+    console.log(`${hour} — ${quarter.toLowerCase()} (хвилини: ${m})`);
+    alert(quarter);
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <p>Запуск із значеннями <code>10:07</code>, <code>14:50</code> та некоректним <code>25:10</code>.</p>
+<figure>
+                    <img src="images/lab4/task1-console.png" alt="Рис. 2 — Діалоги prompt і alert та вкладка Console" class="screenshot">
+                    <figcaption>Рис. 2 — Діалоги prompt і alert та вкладка Console</figcaption>
+                </figure>
+
+                <h2>Завдання №2</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 2
+// Змінна day може набувати одне із 7 значень: '1', '2'... '6' '7'
+// (запитуй це значення у користувача через prompt).
+// Якщо вона має значення '1', то у змінну finish запише понеділок,
+// якщо має значення '2' – вівторок і так далі.
+// Розв'яжіть завдання через switch-case.
+// Не забудьте про дефолтне значення, на випадок, якщо користувач
+// введе в prompt щось інше.
+// Значення змінної finish виведіть в консоль.
+// =====================================================================
+
+function task2() {
+    const day = prompt('Введіть номер дня тижня (від 1 до 7)');
+    let finish;
+
+    switch (day) {
+        case '1':
+            finish = 'понеділок';
+            break;
+        case '2':
+            finish = 'вівторок';
+            break;
+        case '3':
+            finish = 'середа';
+            break;
+        case '4':
+            finish = 'четвер';
+            break;
+        case '5':
+            finish = "п'ятниця";
+            break;
+        case '6':
+            finish = 'субота';
+            break;
+        case '7':
+            finish = 'неділя';
+            break;
+        default:
+            finish = 'такого дня тижня немає';
+    }
+
+    console.log(`day = ${day}, finish = ${finish}`);
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <p>Запуск із значеннями <code>3</code>, <code>7</code> та <code>9</code> (спрацьовує <code>default</code>).</p>
+<figure>
+                    <img src="images/lab4/task2-console.png" alt="Рис. 3 — Діалоги prompt та вкладка Console" class="screenshot">
+                    <figcaption>Рис. 3 — Діалоги prompt та вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task3" class="block">
+                <h2>Завдання №3</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 3
+// Є декілька користувачів User1, User2, User3, з відповідними паролями.
+// (Об'явити, проініціалізувати)
+// Написати програмний код, який запитуватиме у користувача логін
+// (використати prompt) і виводить результат в консоль браузера,
+// використовуючи шаблонний рядок.
+// Після цього ввести логін користувача. Додайте перевірку введеного
+// користувачем значення:
+//  - якщо відвідувач вводить, наприклад, "User1" або "User2" або "User3",
+//    то prompt запитує пароль. У випадку вдалої ідентифікації в alert
+//    вивести «Hello, User1» або «Hello, User2» або «Hello, User3»;
+//  - якщо нічого не ввели або натиснули Cancel, то prompt знову просить
+//    ввести логін користувача;
+//  - в іншому випадку вивести в alert рядок "I don't know you"
+// =====================================================================
+
+const users = {
+    User1: 'pass111',
+    User2: 'pass222',
+    User3: 'pass333',
+};
+
+function task3() {
+    let login = prompt('Введіть логін');
+    console.log(`Введений логін: ${login}`);
+
+    // поки нічого не ввели або натиснули Cancel — питаємо знову
+    while (login === null || login.trim() === '') {
+        login = prompt('Логін не введено. Введіть логін ще раз');
+        console.log(`Введений логін: ${login}`);
+    }
+
+    login = login.trim();
+
+    if (login in users) {
+        const password = prompt(`Введіть пароль для ${login}`);
+
+        if (password === users[login]) {
+            console.log(`${login}: пароль правильний`);
+            alert(`Hello, ${login}`);
+        } else {
+            console.log(`${login}: неправильний пароль`);
+            alert('Wrong password');
+        }
+    } else {
+        console.log(`Користувача ${login} не знайдено`);
+        alert("I don't know you");
+    }
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <p>Три запуски: порожній логін (prompt питає знову), потім <code>User2</code> з правильним паролем; <code>User1</code> з неправильним паролем; невідомий логін <code>Admin</code>.</p>
+<figure>
+                    <img src="images/lab4/task3-console.png" alt="Рис. 4 — Діалоги prompt і alert та вкладка Console" class="screenshot">
+                    <figcaption>Рис. 4 — Діалоги prompt і alert та вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task4" class="block">
+                <h2>Завдання №4</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 4
+// Оголоси функцію getShippingMessage, яка очікує три параметри,
+// значення яких будуть задаватися під час її виклику:
+//  • country — перший параметр, рядок, що містить країну доставки
+//  • price — другий параметр, число, що містить загальну вартість товару
+//  • deliveryFee — третій параметр, число, що містить вартість доставки
+// Напиши код функції так, щоб вона повертала рядок з повідомленням
+// про доставку товару в країну користувача:
+// "Shipping to &lt;country&gt; will cost &lt;totalPrice&gt; credits", де:
+//  • &lt;country&gt; — це країна доставки
+//  • &lt;totalPrice&gt; — це загальна вартість замовлення, що включає вартість
+//    товару і його доставки
+// =====================================================================
+
+function getShippingMessage(country, price, deliveryFee) {
+    const totalPrice = price + deliveryFee;
+    return `Shipping to ${country} will cost ${totalPrice} credits`;
+}
+
+function task4() {
+    console.log(getShippingMessage('Australia', 120, 50));
+    console.log(getShippingMessage('Germany', 80, 20));
+    console.log(getShippingMessage('Sweden', 100, 20));
+    console.log(getShippingMessage('Ukraine', 250, 0));
+}</code></pre>
+                <h3>Результат виконання</h3>
+<figure>
+                    <img src="images/lab4/task4-console.png" alt="Рис. 5 — Вкладка Console" class="screenshot">
+                    <figcaption>Рис. 5 — Вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task5" class="block">
+                <h2>Завдання №5</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 5
+// Станція з продажу ремонтних дроїдів.
+// Оголоси функцію makeTransaction(quantity, pricePerDroid, customerCredits),
+// яка складає та повертає повідомлення про купівлю ремонтних дроїдів.
+// Вона оголошує три параметри:
+//  • quantity — кількість замовлених дроїдів
+//  • pricePerDroid — ціна одного дроїда
+//  • customerCredits — сума коштів на рахунку клієнта
+// Доповни функцію таким чином:
+//  • Оголоси змінну для зберігання загальної суми замовлення і задай
+//    їй вираз розрахунку цієї суми.
+//  • Додай перевірку, чи зможе клієнт оплатити замовлення:
+//    - якщо сума до сплати перевищує кількість кредитів на рахунку
+//      клієнта, функція має повертати рядок "Insufficient funds!"
+//    - в іншому випадку функція має повертати рядок
+//      "You ordered &lt;quantity&gt; droids worth &lt;totalPrice&gt; credits!"
+// =====================================================================
+
+function makeTransaction(quantity, pricePerDroid, customerCredits) {
+    const totalPrice = quantity * pricePerDroid;
+
+    if (totalPrice &gt; customerCredits) {
+        return 'Insufficient funds!';
+    }
+
+    return `You ordered ${quantity} droids worth ${totalPrice} credits!`;
+}
+
+function task5() {
+    console.log(makeTransaction(5, 3000, 23000));
+    console.log(makeTransaction(3, 1000, 15000));
+    console.log(makeTransaction(10, 5000, 8000));
+    console.log(makeTransaction(8, 2000, 10000));
+    console.log(makeTransaction(10, 500, 5000));
+}</code></pre>
+                <h3>Результат виконання</h3>
+<figure>
+                    <img src="images/lab4/task5-console.png" alt="Рис. 6 — Вкладка Console" class="screenshot">
+                    <figcaption>Рис. 6 — Вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task6" class="block">
+                <h2>Завдання №6</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 6
+// Напиши функцію під назвою makeArray, яка приймає три параметри:
+// firstArray (масив), secondArray (масив) і maxLength (число).
+// Функція повинна створювати новий масив, який містить усі елементи
+// з firstArray, а потім усі елементи з secondArray.
+//  • Якщо кількість елементів у новому масиві перевищує maxLength,
+//    функція повинна повернути копію масиву з довжиною maxLength елементів.
+//  • В іншому випадку функція повинна повернути весь новий масив.
+// =====================================================================
+
+function makeArray(firstArray, secondArray, maxLength) {
+    const newArray = firstArray.concat(secondArray);
+
+    if (newArray.length &gt; maxLength) {
+        return newArray.slice(0, maxLength);
+    }
+
+    return newArray;
+}
+
+function task6() {
+    console.log(makeArray(['Mango', 'Poly'], ['Ajax', 'Chelsea'], 3));
+    console.log(makeArray(['Mango', 'Poly', 'Houston'], ['Ajax', 'Chelsea'], 4));
+    console.log(makeArray(['Mango'], ['Ajax', 'Chelsea', 'Poly', 'Houston'], 3));
+    console.log(makeArray(['Earth', 'Jupiter'], ['Neptune', 'Uranus'], 2));
+    console.log(makeArray(['Earth', 'Jupiter'], ['Neptune', 'Uranus'], 4));
+    console.log(makeArray([], ['Neptune', 'Uranus'], 5));
+}</code></pre>
+                <h3>Результат виконання</h3>
+<figure>
+                    <img src="images/lab4/task6-console.png" alt="Рис. 7 — Вкладка Console" class="screenshot">
+                    <figcaption>Рис. 7 — Вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task7" class="block">
+                <h2>Завдання №7 (варіант 6)</h2>
+                <h3>Програмний код</h3>
+<pre class="code-long"><code>// =====================================================================
+// ЗАВДАННЯ 7 (варіант 6)
+// 1. Створити одновимірний масив, кількість елементів якого задана
+//    користувачем. Обчислити суму елементів між максимальним та
+//    мінімальним значеннями масиву. Застосувати функції.
+// 2. Упорядкувати масив у порядку зростання (метод швидкого сортування).
+//    Надрукувати вхідний та вихідний масив. Застосувати функції.
+// =====================================================================
+
+// створює масив заданої довжини з випадковими цілими числами від min до max
+function createRandomArray(length, min, max) {
+    const arr = [];
+    for (let i = 0; i &lt; length; i++) {
+        arr.push(Math.floor(Math.random() * (max - min + 1)) + min);
+    }
+    return arr;
+}
+
+// повертає індекс максимального елемента
+function indexOfMax(arr) {
+    let index = 0;
+    for (let i = 1; i &lt; arr.length; i++) {
+        if (arr[i] &gt; arr[index]) {
+            index = i;
+        }
+    }
+    return index;
+}
+
+// повертає індекс мінімального елемента
+function indexOfMin(arr) {
+    let index = 0;
+    for (let i = 1; i &lt; arr.length; i++) {
+        if (arr[i] &lt; arr[index]) {
+            index = i;
+        }
+    }
+    return index;
+}
+
+// сума елементів, що стоять між максимальним і мінімальним (не включно)
+function sumBetweenMaxAndMin(arr) {
+    const iMax = indexOfMax(arr);
+    const iMin = indexOfMin(arr);
+    const start = Math.min(iMax, iMin);
+    const end = Math.max(iMax, iMin);
+
+    let sum = 0;
+    for (let i = start + 1; i &lt; end; i++) {
+        sum += arr[i];
+    }
+    return sum;
+}
+
+// швидке сортування (quick sort) за зростанням
+function quickSort(arr) {
+    if (arr.length &lt;= 1) {
+        return arr;
+    }
+
+    const pivot = arr[Math.floor(arr.length / 2)];
+    const left = [];
+    const middle = [];
+    const right = [];
+
+    for (const item of arr) {
+        if (item &lt; pivot) {
+            left.push(item);
+        } else if (item &gt; pivot) {
+            right.push(item);
+        } else {
+            middle.push(item);
+        }
+    }
+
+    return [...quickSort(left), ...middle, ...quickSort(right)];
+}
+
+function task7() {
+    const input = prompt('Введіть кількість елементів масиву');
+    const length = Number(input);
+
+    if (input === null || !Number.isInteger(length) || length &lt; 2) {
+        alert('Кількість елементів має бути цілим числом, не меншим за 2');
+        return;
+    }
+
+    const numbers = createRandomArray(length, -50, 50);
+    console.log(`Вхідний масив (${length} ел.): [${numbers.join(', ')}]`);
+
+    const iMax = indexOfMax(numbers);
+    const iMin = indexOfMin(numbers);
+    console.log(`Максимальний елемент: ${numbers[iMax]} (індекс ${iMax})`);
+    console.log(`Мінімальний елемент: ${numbers[iMin]} (індекс ${iMin})`);
+    console.log(`Сума елементів між максимальним і мінімальним: ${sumBetweenMaxAndMin(numbers)}`);
+
+    const sorted = quickSort(numbers);
+    console.log(`Вхідний масив:  [${numbers.join(', ')}]`);
+    console.log(`Вихідний масив (швидке сортування за зростанням): [${sorted.join(', ')}]`);
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <p>Масив із 10 елементів заповнюється випадковими числами від −50 до 50. Сумуються елементи, що стоять між максимальним і мінімальним (самі вони не враховуються).</p>
+<figure>
+                    <img src="images/lab4/task7-console.png" alt="Рис. 8 — Діалог prompt та вкладка Console" class="screenshot">
+                    <figcaption>Рис. 8 — Діалог prompt та вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task8" class="block">
+                <h2>Завдання №8</h2>
+                <h3>Програмний код</h3>
+<pre><code>// =====================================================================
+// ЗАВДАННЯ 8
+// Є двовимірний масив додатніх і від'ємних чисел.
+// (об'явити, проініціалізувати генератором випадкових чисел).
+// Вивести у Console браузера.
+// Збережи перший і останній елементи масиву в окремі змінні.
+// Вставити 25 після другого елемента масиву.
+// Вивести у Console браузера.
+// =====================================================================
+
+function task8() {
+    const rows = 4;
+    const cols = 5;
+    const matrix = [];
+
+    for (let i = 0; i &lt; rows; i++) {
+        matrix.push(createRandomArray(cols, -99, 99));
+    }
+
+    console.log('Двовимірний масив:');
+    // виводимо копію, щоб у консолі лишився масив до змін
+    console.table(matrix.map(row =&gt; row.slice()));
+
+    // перший і останній елементи двовимірного масиву
+    const first = matrix[0][0];
+    const last = matrix[rows - 1][cols - 1];
+    console.log(`Перший елемент: ${first}, останній елемент: ${last}`);
+
+    // вставляємо 25 після другого елемента в кожному рядку
+    for (const row of matrix) {
+        row.splice(2, 0, 25);
+    }
+
+    console.log('Масив після вставки 25 після другого елемента кожного рядка:');
+    console.table(matrix);
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <p>Масив 4×5 заповнюється випадковими числами від −99 до 99 і виводиться через <code>console.table()</code>. Число 25 вставляється методом <code>splice()</code> на позицію з індексом 2 у кожному рядку.</p>
+<figure>
+                    <img src="images/lab4/task8-console.png" alt="Рис. 9 — Вкладка Console" class="screenshot">
+                    <figcaption>Рис. 9 — Вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task9" class="block">
+                <h2>Завдання №9 (варіант 6). Календар</h2>
+                <p>Календар відкривається кліком по полю «Дата». Кнопки ‹ › перемикають місяці, « » — роки. Клік по числу записує дату в поле у форматі ДД.ММ.РРРР, кнопка «Скасувати» очищає вибір. Поточний день обведено рамкою, вибраний — зафарбовано.</p>
+                <h3>HTML-код</h3>
+<pre><code>&lt;div class="calendar-task"&gt;
+    &lt;h3&gt;Завдання 9. Календар (варіант 6)&lt;/h3&gt;
+
+    &lt;div class="date-field"&gt;
+        &lt;label for="date-input"&gt;Дата&lt;/label&gt;
+        &lt;input type="text" id="date-input" placeholder="ДД.ММ.РРРР" readonly&gt;
+
+        &lt;div class="calendar" id="calendar" hidden&gt;
+            &lt;div class="calendar__header"&gt;
+                &lt;button type="button" data-action="prev-year" title="Попередній рік"&gt;&amp;laquo;&lt;/button&gt;
+                &lt;button type="button" data-action="prev-month" title="Попередній місяць"&gt;&amp;lsaquo;&lt;/button&gt;
+                &lt;span class="calendar__title"&gt;&lt;/span&gt;
+                &lt;button type="button" data-action="next-month" title="Наступний місяць"&gt;&amp;rsaquo;&lt;/button&gt;
+                &lt;button type="button" data-action="next-year" title="Наступний рік"&gt;&amp;raquo;&lt;/button&gt;
+            &lt;/div&gt;
+
+            &lt;div class="calendar__weekdays"&gt;
+                &lt;span&gt;Пн&lt;/span&gt;&lt;span&gt;Вт&lt;/span&gt;&lt;span&gt;Ср&lt;/span&gt;&lt;span&gt;Чт&lt;/span&gt;&lt;span&gt;Пт&lt;/span&gt;&lt;span&gt;Сб&lt;/span&gt;&lt;span&gt;Нд&lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div class="calendar__days"&gt;&lt;/div&gt;
+
+            &lt;div class="calendar__footer"&gt;
+                &lt;button type="button" data-action="today"&gt;Сьогодні&lt;/button&gt;
+                &lt;button type="button" data-action="clear"&gt;Скасувати&lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                <h3>JavaScript-код</h3>
+<pre class="code-long"><code>// =====================================================================
+// ЗАВДАННЯ 9 (варіант 6)
+// Календар.
+// Реалізувати можливість вибору дати у елемент форми з спеціального
+// візуального компоненту. Вимоги до компоненту: вибір числа, перехід між
+// місяцями та роками, відміна вибору дати.
+// =====================================================================
+
+const MONTHS = ['Січень', 'Лютий', 'Березень', 'Квітень', 'Травень', 'Червень',
+    'Липень', 'Серпень', 'Вересень', 'Жовтень', 'Листопад', 'Грудень'];
+
+function initCalendar() {
+    const input = document.querySelector('#date-input');
+    const calendar = document.querySelector('#calendar');
+    const title = calendar.querySelector('.calendar__title');
+    const daysBox = calendar.querySelector('.calendar__days');
+
+    let selectedDate = null;          // вибрана дата
+    let viewYear = new Date().getFullYear();   // рік, що показується
+    let viewMonth = new Date().getMonth();     // місяць, що показується
+
+    // число з нулем попереду: 5 -&gt; "05"
+    function pad(n) {
+        return String(n).padStart(2, '0');
+    }
+
+    function formatDate(date) {
+        return `${pad(date.getDate())}.${pad(date.getMonth() + 1)}.${date.getFullYear()}`;
+    }
+
+    function isSameDay(a, b) {
+        return a &amp;&amp; b &amp;&amp;
+            a.getDate() === b.getDate() &amp;&amp;
+            a.getMonth() === b.getMonth() &amp;&amp;
+            a.getFullYear() === b.getFullYear();
+    }
+
+    // малює сітку днів поточного місяця
+    function render() {
+        title.textContent = `${MONTHS[viewMonth]} ${viewYear}`;
+        daysBox.innerHTML = '';
+
+        const firstDay = new Date(viewYear, viewMonth, 1);
+        const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+        // тиждень починається з понеділка: неділя (0) стає 6
+        const shift = (firstDay.getDay() + 6) % 7;
+        const today = new Date();
+
+        for (let i = 0; i &lt; shift; i++) {
+            daysBox.append(document.createElement('span'));
+        }
+
+        for (let d = 1; d &lt;= daysInMonth; d++) {
+            const date = new Date(viewYear, viewMonth, d);
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'calendar__day';
+            button.textContent = d;
+
+            if (isSameDay(date, today)) {
+                button.classList.add('calendar__day--today');
+            }
+            if (isSameDay(date, selectedDate)) {
+                button.classList.add('calendar__day--selected');
+            }
+
+            button.addEventListener('click', function () {
+                selectedDate = date;
+                input.value = formatDate(date);
+                console.log(`Вибрано дату: ${input.value}`);
+                close();
+            });
+
+            daysBox.append(button);
+        }
+    }
+
+    function changeMonth(step) {
+        viewMonth += step;
+        if (viewMonth &lt; 0) {
+            viewMonth = 11;
+            viewYear--;
+        } else if (viewMonth &gt; 11) {
+            viewMonth = 0;
+            viewYear++;
+        }
+        render();
+    }
+
+    function changeYear(step) {
+        viewYear += step;
+        render();
+    }
+
+    function open() {
+        if (selectedDate) {
+            viewYear = selectedDate.getFullYear();
+            viewMonth = selectedDate.getMonth();
+        }
+        render();
+        calendar.hidden = false;
+    }
+
+    function close() {
+        calendar.hidden = true;
+    }
+
+    input.addEventListener('click', open);
+    calendar.querySelector('[data-action="prev-year"]').addEventListener('click', () =&gt; changeYear(-1));
+    calendar.querySelector('[data-action="next-year"]').addEventListener('click', () =&gt; changeYear(1));
+    calendar.querySelector('[data-action="prev-month"]').addEventListener('click', () =&gt; changeMonth(-1));
+    calendar.querySelector('[data-action="next-month"]').addEventListener('click', () =&gt; changeMonth(1));
+
+    calendar.querySelector('[data-action="today"]').addEventListener('click', function () {
+        const now = new Date();
+        viewYear = now.getFullYear();
+        viewMonth = now.getMonth();
+        render();
+    });
+
+    // відміна вибору дати
+    calendar.querySelector('[data-action="clear"]').addEventListener('click', function () {
+        selectedDate = null;
+        input.value = '';
+        console.log('Вибір дати скасовано');
+        close();
+    });
+
+    // клік поза календарем закриває його
+    document.addEventListener('click', function (event) {
+        if (!calendar.hidden &amp;&amp; !calendar.contains(event.target) &amp;&amp; event.target !== input) {
+            close();
+        }
+    });
+}</code></pre>
+                <h3>Результат виконання</h3>
+                <div class="screens">
+<figure>
+                    <img src="images/lab4/task9-calendar.png" alt="Рис. 10 — Вибрано 14 жовтня" class="screenshot">
+                    <figcaption>Рис. 10 — Вибрано 14 жовтня</figcaption>
+                </figure>
+<figure>
+                    <img src="images/lab4/task9-next-year.png" alt="Рис. 11 — Перехід на наступний рік" class="screenshot">
+                    <figcaption>Рис. 11 — Перехід на наступний рік</figcaption>
+                </figure>
+                </div>
+<figure>
+                    <img src="images/lab4/task9-cleared.png" alt="Рис. 12 — Вибір скасовано" class="screenshot">
+                    <figcaption>Рис. 12 — Вибір скасовано</figcaption>
+                </figure>
+<figure>
+                    <img src="images/lab4/task9-console.png" alt="Рис. 13 — Вкладка Console" class="screenshot">
+                    <figcaption>Рис. 13 — Вкладка Console</figcaption>
+                </figure>
+            </section>
+
+            <section id="task10" class="block">
+                <h2>Завдання №10. Вікно авторизації</h2>
+                <p>У власному застосунку MODHUB кнопка «Увійти» в шапці відкриває модальне вікно, зроблене тегом <code>&lt;dialog&gt;</code>. Перевірки:</p>
+                <ul>
+                    <li>пошта — обов'язкова, формат <code>name@domain.xx</code> (регулярний вираз);</li>
+                    <li>пароль — обов'язковий, не менше 8 символів, хоча б одна літера і одна цифра;</li>
+                    <li>помилка показується під полем при надсиланні та після виходу з поля, і зникає, щойно поле виправлено;</li>
+                    <li>після успішної перевірки формату дані порівнюються з тестовим користувачем; при збігу в шапці замість «Увійти» з'являється пошта.</li>
+                </ul>
+                <p><a href="https://USERNAME.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026/" target="_blank" class="open-link">Відкрити сайт</a></p>
+<figure>
+                    <img src="images/lab4/task10-page.png" alt="Рис. 14 — Вікно авторизації на головній сторінці" class="screenshot">
+                    <figcaption>Рис. 14 — Вікно авторизації на головній сторінці</figcaption>
+                </figure>
+                <div class="screens">
+<figure>
+                    <img src="images/lab4/task10-required.png" alt="Рис. 15 — Порожні поля" class="screenshot">
+                    <figcaption>Рис. 15 — Порожні поля</figcaption>
+                </figure>
+<figure>
+                    <img src="images/lab4/task10-invalid.png" alt="Рис. 16 — Неправильний формат" class="screenshot">
+                    <figcaption>Рис. 16 — Неправильний формат</figcaption>
+                </figure>
+<figure>
+                    <img src="images/lab4/task10-wrong.png" alt="Рис. 17 — Неправильна пошта або пароль" class="screenshot">
+                    <figcaption>Рис. 17 — Неправильна пошта або пароль</figcaption>
+                </figure>
+<figure>
+                    <img src="images/lab4/task10-success.png" alt="Рис. 18 — Успішний вхід" class="screenshot">
+                    <figcaption>Рис. 18 — Успішний вхід</figcaption>
+                </figure>
+                </div>
+<figure>
+                    <img src="images/lab4/task10-header.png" alt="Рис. 19 — Пошта користувача в шапці після входу" class="screenshot">
+                    <figcaption>Рис. 19 — Пошта користувача в шапці після входу</figcaption>
+                </figure>
+                <h3>HTML-код</h3>
+<pre><code>&lt;dialog class="auth" id="auth"&gt;
+    &lt;form class="auth__form" id="auth-form" novalidate&gt;
+        &lt;button type="button" class="auth__close" data-close-login aria-label="Закрити"&gt;&amp;times;&lt;/button&gt;
+
+        &lt;h2 class="auth__title"&gt;Вхід у MODHUB&lt;/h2&gt;
+        &lt;p class="auth__subtitle"&gt;Увійдіть, щоб завантажувати та оцінювати моди.&lt;/p&gt;
+
+        &lt;div class="auth__field"&gt;
+            &lt;label for="auth-email"&gt;Електронна пошта&lt;/label&gt;
+            &lt;input type="email" id="auth-email" name="email" placeholder="name@example.com" autocomplete="email"&gt;
+            &lt;p class="auth__error" id="auth-email-error"&gt;&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;div class="auth__field"&gt;
+            &lt;label for="auth-password"&gt;Пароль&lt;/label&gt;
+            &lt;div class="auth__password"&gt;
+                &lt;input type="password" id="auth-password" name="password" placeholder="Не менше 8 символів" autocomplete="current-password"&gt;
+                &lt;button type="button" class="auth__toggle" data-toggle-password&gt;Показати&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;p class="auth__error" id="auth-password-error"&gt;&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;label class="auth__remember"&gt;
+            &lt;input type="checkbox" name="remember"&gt; Запам'ятати мене
+        &lt;/label&gt;
+
+        &lt;p class="auth__message" id="auth-message"&gt;&lt;/p&gt;
+
+        &lt;button type="submit" class="btn-accent auth__submit"&gt;Увійти&lt;/button&gt;
+
+        &lt;p class="auth__hint"&gt;Тестовий акаунт: gamer@modhub.ua / Modhub2026&lt;/p&gt;
+    &lt;/form&gt;
+&lt;/dialog&gt;</code></pre>
+                <h3>JavaScript-код (js/auth.js)</h3>
+<pre class="code-long"><code>// ===== Вікно авторизації з перевіркою введених даних =====
+
+const authDialog = document.querySelector('#auth');
+const authForm = document.querySelector('#auth-form');
+const emailInput = document.querySelector('#auth-email');
+const passwordInput = document.querySelector('#auth-password');
+const emailError = document.querySelector('#auth-email-error');
+const passwordError = document.querySelector('#auth-password-error');
+const authMessage = document.querySelector('#auth-message');
+const loginButton = document.querySelector('[data-open-login]');
+
+// тестовий користувач (сервера немає, тому перевіряємо тут)
+const DEMO_USER = {
+    email: 'gamer@modhub.ua',
+    password: 'Modhub2026',
+};
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+
+// ----- правила перевірки -----
+
+function validateEmail(value) {
+    if (value === '') {
+        return 'Введіть електронну пошту';
+    }
+    if (!EMAIL_PATTERN.test(value)) {
+        return 'Неправильний формат пошти, приклад: name@example.com';
+    }
+    return '';
+}
+
+function validatePassword(value) {
+    if (value === '') {
+        return 'Введіть пароль';
+    }
+    if (value.length &lt; 8) {
+        return `Пароль має містити щонайменше 8 символів (зараз ${value.length})`;
+    }
+    if (!/[a-zа-яіїєґ]/i.test(value) || !/\d/.test(value)) {
+        return 'Пароль має містити хоча б одну літеру і одну цифру';
+    }
+    return '';
+}
+
+// показує або прибирає помилку під полем
+function showError(input, errorBox, message) {
+    errorBox.textContent = message;
+    input.classList.toggle('is-invalid', message !== '');
+    input.setAttribute('aria-invalid', message !== '');
+}
+
+function checkField(input, errorBox, validate) {
+    const message = validate(input.value.trim());
+    showError(input, errorBox, message);
+    return message === '';
+}
+
+// ----- відкриття і закриття вікна -----
+
+function openLogin() {
+    authForm.reset();
+    showError(emailInput, emailError, '');
+    showError(passwordInput, passwordError, '');
+    authMessage.textContent = '';
+    authMessage.className = 'auth__message';
+    authDialog.showModal();
+    emailInput.focus();
+}
+
+loginButton.addEventListener('click', openLogin);
+
+document.querySelector('[data-close-login]').addEventListener('click', function () {
+    authDialog.close();
+});
+
+// клік по затемненому фону закриває вікно
+authDialog.addEventListener('click', function (event) {
+    if (event.target === authDialog) {
+        authDialog.close();
+    }
+});
+
+// показати / сховати пароль
+document.querySelector('[data-toggle-password]').addEventListener('click', function () {
+    const hidden = passwordInput.type === 'password';
+    passwordInput.type = hidden ? 'text' : 'password';
+    this.textContent = hidden ? 'Сховати' : 'Показати';
+});
+
+// ----- перевірка під час введення -----
+
+// після виходу з поля — перевіряємо його
+emailInput.addEventListener('blur', function () {
+    if (emailInput.value !== '') {
+        checkField(emailInput, emailError, validateEmail);
+    }
+});
+
+passwordInput.addEventListener('blur', function () {
+    if (passwordInput.value !== '') {
+        checkField(passwordInput, passwordError, validatePassword);
+    }
+});
+
+// поки користувач виправляє — ховаємо помилку, щойно поле стало правильним
+emailInput.addEventListener('input', function () {
+    if (emailInput.classList.contains('is-invalid')) {
+        checkField(emailInput, emailError, validateEmail);
+    }
+});
+
+passwordInput.addEventListener('input', function () {
+    if (passwordInput.classList.contains('is-invalid')) {
+        checkField(passwordInput, passwordError, validatePassword);
+    }
+});
+
+// ----- надсилання форми -----
+
+authForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    authMessage.textContent = '';
+    authMessage.className = 'auth__message';
+
+    const emailOk = checkField(emailInput, emailError, validateEmail);
+    const passwordOk = checkField(passwordInput, passwordError, validatePassword);
+
+    if (!emailOk) {
+        emailInput.focus();
+        return;
+    }
+    if (!passwordOk) {
+        passwordInput.focus();
+        return;
+    }
+
+    const email = emailInput.value.trim().toLowerCase();
+    const password = passwordInput.value;
+
+    if (email !== DEMO_USER.email || password !== DEMO_USER.password) {
+        authMessage.textContent = 'Неправильна пошта або пароль';
+        authMessage.classList.add('auth__message--error');
+        return;
+    }
+
+    authMessage.textContent = `Вітаємо, ${email}! Вхід виконано.`;
+    authMessage.classList.add('auth__message--success');
+
+    // замість «Увійти» в шапці показуємо пошту користувача
+    loginButton.textContent = email;
+
+    setTimeout(function () {
+        authDialog.close();
+    }, 1200);
+});</code></pre>
+                <h3>CSS-код</h3>
+<pre class="code-long"><code>/* =========================================================
+   Вікно авторизації (ЛР №4, завдання 10)
+   ========================================================= */
+.header__login {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.header__login:hover {
+    color: var(--accent);
+}
+
+.auth {
+    width: min(26rem, calc(100vw - 2rem));
+    margin: auto;
+    padding: 0;
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border-input);
+    border-radius: 0.5rem;
+    box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.5);
+}
+
+.auth::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.auth[open] {
+    animation: auth-in 0.25s ease;
+}
+
+@keyframes auth-in {
+    from {
+        opacity: 0;
+        transform: translateY(1rem) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.auth__form {
+    position: relative;
+    padding: 2rem 1.75rem 1.5rem;
+}
+
+.auth__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 2rem;
+    height: 2rem;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.auth__close:hover {
+    color: var(--text);
+}
+
+.auth__title {
+    margin-bottom: 0.25rem;
+}
+
+.auth__subtitle {
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    margin-bottom: 1.5rem;
+}
+
+.auth__field {
+    margin-bottom: 0.75rem;
+}
+
+.auth__field label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-soft);
+    margin-bottom: 0.375rem;
+}
+
+.auth__field input {
+    width: 100%;
+    background-color: var(--bg);
+    border: 1px solid var(--border-input);
+    border-radius: var(--radius);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.875rem;
+    padding: 0.625rem 0.75rem;
+    transition: border-color 0.2s;
+}
+
+.auth__field input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.auth__field input.is-invalid {
+    border-color: #ff6b6b;
+}
+
+.auth__password {
+    position: relative;
+}
+
+.auth__password input {
+    padding-right: 5.5rem;
+}
+
+.auth__toggle {
+    position: absolute;
+    top: 50%;
+    right: 0.5rem;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+.auth__toggle:hover {
+    color: var(--accent);
+}
+
+.auth__error {
+    min-height: 1.125rem;
+    margin-top: 0.25rem;
+    font-size: 0.75rem;
+    color: #ff6b6b;
+}
+
+.auth__remember {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    color: var(--text-soft);
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+}
+
+.auth__remember input {
+    accent-color: var(--accent);
+}
+
+.auth__message {
+    font-size: 0.8125rem;
+    margin-bottom: 0.75rem;
+}
+
+.auth__message:empty {
+    display: none;
+}
+
+.auth__message--error {
+    color: #ff6b6b;
+}
+
+.auth__message--success {
+    color: var(--accent);
+}
+
+.auth__submit {
+    width: 100%;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+}
+
+.auth__hint {
+    margin-top: 1rem;
+    font-size: 0.6875rem;
+    color: var(--text-muted);
+    text-align: center;
+}</code></pre>
+            </section>
+
+            <!-- Висновки -->
+            <section id="conclusions" class="block">
+                <h2>Висновки</h2>
+                <p>У ході лабораторної роботи створено окремий репозиторій для завдань з JavaScript. Сценарій <code>lesson-4.js</code> підключено до HTML-документа тегом <code>&lt;script&gt;</code>, умова кожного завдання записана коментарем перед його розв'язком.</p>
+                <p>У завданнях №1–3 використано введення через <code>prompt()</code>, виведення через <code>alert()</code> і <code>console.log()</code>, шаблонні рядки, розгалуження <code>if...else</code> та <code>switch-case</code> з гілкою <code>default</code>, цикл <code>while</code> для повторного запиту. Також перевіряється, що введено (<code>null</code> при «Скасувати», порожній рядок, неправильний формат).</p>
+                <p>У завданнях №4–6 оголошено функції з параметрами, які повертають результат через <code>return</code>. Використано методи масивів <code>concat()</code> і <code>slice()</code>.</p>
+                <p>У завданнях №7–8 опрацьовано одновимірні та двовимірні масиви, заповнені генератором випадкових чисел: пошук максимуму й мінімуму та їх індексів, сума елементів між ними, швидке сортування (рекурсивна функція), вставка елемента методом <code>splice()</code> і виведення через <code>console.table()</code>.</p>
+                <p>У завданні №9 створено візуальний компонент «Календар». Сітка днів будується з JavaScript через <code>document.createElement()</code> та об'єкт <code>Date</code>, події обробляються через <code>addEventListener()</code>.</p>
+                <p>У завданні №10 у власний застосунок MODHUB додано вікно авторизації з перевіркою введених даних регулярними виразами та виведенням помилок біля полів.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Захаров Олег, група ІА-44, ФІОТ</p>
+    </footer>
+
+</body>
+</html>
