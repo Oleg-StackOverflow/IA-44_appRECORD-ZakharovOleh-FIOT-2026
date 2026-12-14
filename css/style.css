@@ -305,6 +305,11 @@ figcaption {
     flex: 0 1 260px;
 }
 
+.screens--two figure {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 260px;
+}
+
 .scheme {
     max-width: 240px;
 }
