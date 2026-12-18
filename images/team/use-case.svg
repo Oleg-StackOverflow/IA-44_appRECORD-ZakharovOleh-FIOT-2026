@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#222" stroke-width="1.4"/></marker></defs>
+<rect width="980" height="640" fill="#fff"/>
+<rect x="235" y="30" width="540" height="595" rx="6" fill="#f7f9fc" stroke="#222" stroke-width="1.5"/>
+<text x="505" y="22" text-anchor="middle" font-size="15" font-weight="bold">Система «Трекер витрат»</text>
+<line x1="110" y1="320" x2="336.9" y2="123.7" stroke="#222" stroke-width="1.3"/>
+<line x1="110" y1="320" x2="308.1" y2="240.0" stroke="#222" stroke-width="1.3"/>
+<line x1="110" y1="320" x2="258.0" y2="320.0" stroke="#222" stroke-width="1.3"/>
+<line x1="110" y1="320" x2="303.8" y2="390.8" stroke="#222" stroke-width="1.3"/>
+<line x1="110" y1="320" x2="334.7" y2="501.5" stroke="#222" stroke-width="1.3"/>
+<line x1="456.2" y1="114.2" x2="553.8" y2="135.8" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="119.0" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«include»</text>
+<line x1="456.2" y1="195.8" x2="553.8" y2="174.2" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="179.0" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«include»</text>
+<line x1="468.0" y1="229.5" x2="542.0" y2="240.5" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="229.0" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«include»</text>
+<line x1="535.1" y1="78.5" x2="474.9" y2="84.5" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="75.5" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«extend»</text>
+<line x1="547.9" y1="497.1" x2="462.1" y2="512.9" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="499.0" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«extend»</text>
+<line x1="544.9" y1="559.2" x2="465.1" y2="545.8" stroke="#222" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="505.0" y="546.5" text-anchor="middle" font-size="12" font-style="italic" fill="#333" paint-order="stroke" stroke="#f7f9fc" stroke-width="4">«extend»</text>
+<ellipse cx="370" cy="95" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="370" y="100.0" text-anchor="middle" font-size="13">Додати запис</text>
+<ellipse cx="370" cy="215" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="370" y="220.0" text-anchor="middle" font-size="13">Видалити запис</text>
+<ellipse cx="370" cy="320" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="370" y="325.0" text-anchor="middle" font-size="13">Переглянути баланс</text>
+<ellipse cx="370" cy="415" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="370" y="412.0" text-anchor="middle" font-size="13">Переглянути діаграму</text>
+<text x="370" y="428.0" text-anchor="middle" font-size="13">витрат</text>
+<ellipse cx="370" cy="530" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="370" y="535.0" text-anchor="middle" font-size="13">Переглянути історію</text>
+<ellipse cx="640" cy="68" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="640" y="73.0" text-anchor="middle" font-size="13">Вказати категорію</text>
+<ellipse cx="640" cy="155" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="640" y="152.0" text-anchor="middle" font-size="13">Зберегти дані</text>
+<text x="640" y="168.0" text-anchor="middle" font-size="13">в localStorage</text>
+<ellipse cx="640" cy="255" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="640" y="260.0" text-anchor="middle" font-size="13">Підтвердити видалення</text>
+<ellipse cx="640" cy="480" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="640" y="485.0" text-anchor="middle" font-size="13">Фільтрувати за типом</text>
+<ellipse cx="640" cy="575" rx="112" ry="30" fill="#fff" stroke="#222" stroke-width="1.4"/>
+<text x="640" y="580.0" text-anchor="middle" font-size="13">Фільтрувати за місяцем</text>
+<g stroke="#222" stroke-width="1.6" fill="none"><circle cx="110" cy="268" r="16" fill="#fff"/><line x1="110" y1="284" x2="110" y2="330"/><line x1="84" y1="300" x2="136" y2="300"/><line x1="110" y1="330" x2="90" y2="364"/><line x1="110" y1="330" x2="130" y2="364"/></g>
+<text x="110" y="386" text-anchor="middle" font-size="14" font-weight="bold">Користувач</text>
+</svg>

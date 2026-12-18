@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Командний проєкт — Звіти з лабораторних робіт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка звіту -->
+    <header class="header">
+        <div class="header__text">
+            <h1>Звіти з лабораторних робіт<br>
+                з дисципліни «WEB-орієнтовані технології. Frontend розробки»</h1>
+            <p class="header__student">Виконавець: студент групи <b>ІА-44</b> Захаров Олег</p>
+        </div>
+        <img src="images/photo.jpg" alt="Фото студента" class="header__photo" width="120" height="150">
+    </header>
+
+    <!-- Навігація по лабораторних роботах -->
+    <nav class="labs">
+        <a href="index.html" class="labs__item">Лабораторна робота №1</a>
+        <a href="lab2.html" class="labs__item">Лабораторна робота №2</a>
+        <a href="lab3.html" class="labs__item">Лабораторна робота №3</a>
+        <a href="lab4.html" class="labs__item">Лабораторна робота №4</a>
+        <a href="lab5.html" class="labs__item">Лабораторна робота №5</a>
+        <a href="lab6.html" class="labs__item">Лабораторна робота №6</a>
+        <a href="lab7.html" class="labs__item">Лабораторна робота №7</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №8</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №9</a>
+    </nav>
+
+    <!-- Навігація по проєктах -->
+    <nav class="labs labs--projects" aria-label="Проєкти">
+        <a href="project-html.html" class="labs__item">Індивідуальний заліковий проєкт (HTML+CSS+JS)</a>
+        <a href="#" class="labs__item labs__item--disabled">Індивідуальний заліковий проєкт з використанням React</a>
+        <a href="team.html" class="labs__item labs__item--active">Командний проєкт</a>
+    </nav>
+
+    <div class="layout">
+
+        <!-- Меню командного проєкту -->
+        <aside class="menu">
+            <a href="#topic" class="menu__item">1. Назва команди</a>
+            <a href="#theme" class="menu__item">2. Тема та посилання</a>
+            <a href="#stack" class="menu__item">3. Стек технологій</a>
+            <a href="#team" class="menu__item">4. Склад команди</a>
+            <a href="#roles" class="menu__item">5. Ролі</a>
+            <a href="#role-1" class="menu__item menu__item--sub">5.1 Захаров Олег</a>
+            <a href="#role-2" class="menu__item menu__item--sub">5.2 Дорошенко Назар</a>
+            <a href="#role-3" class="menu__item menu__item--sub">5.3 Буцик Богдан</a>
+            <a href="#logic" class="menu__item">6. Опис бізнес-логіки</a>
+            <a href="#use-case" class="menu__item">7. Use-case діаграма</a>
+            <a href="#requirements" class="menu__item">8. Функціональні та нефункціональні вимоги</a>
+            <a href="#files" class="menu__item">9. Файлова структура</a>
+            <a href="#modules" class="menu__item">10. Опис модулів кодової бази</a>
+            <a href="#conclusions" class="menu__item">11. Висновки</a>
+        </aside>
+
+        <!-- Місце виведення інформації -->
+        <main class="content">
+
+            <section id="topic" class="block">
+                <h2>Командний проєкт</h2>
+                <h3>1. Назва команди</h3>
+                <p><b>Команда №3</b>, група ІА-44.</p>
+            </section>
+
+            <section id="theme" class="block">
+                <h2>2. Тема, посилання на GitHub і жива сторінка</h2>
+                <p><b>Тема:</b> «Трекер витрат» — WEB-застосунок для обліку особистих доходів і витрат.</p>
+                <table class="links-table">
+                    <tr>
+                        <th rowspan="2">Командний проєкт</th>
+                        <td>Репозиторій</td>
+                        <td><a href="https://github.com/Oleg-StackOverflow/Team-Project-Web-2026" target="_blank">github.com/Oleg-StackOverflow/Team-Project-Web-2026</a></td>
+                    </tr>
+                    <tr>
+                        <td>Жива сторінка</td>
+                        <td><a href="https://oleg-stackoverflow.github.io/Team-Project-Web-2026/" target="_blank">oleg-stackoverflow.github.io/Team-Project-Web-2026</a></td>
+                    </tr>
+                </table>
+                <figure>
+                    <img src="images/team/main.png" alt="Головна сторінка трекера витрат" class="screenshot">
+                    <figcaption>Рис. 1 — Трекер витрат із заповненими даними</figcaption>
+                </figure>
+            </section>
+
+            <section id="stack" class="block">
+                <h2>3. Стек технологій</h2>
+                <table class="theory-table">
+                    <tr><th>Технологія</th><th>Для чого використано</th></tr>
+                    <tr><td>HTML5</td><td>Семантична розмітка сторінки (<code>header</code>, <code>main</code>, <code>section</code>, <code>footer</code>), форма з полями <code>number</code>, <code>date</code>, <code>select</code>, <code>month</code>.</td></tr>
+                    <tr><td>CSS3</td><td>Flexbox (картки підсумків, легенда), Grid (форма й діаграма поруч), кругова діаграма на <code>border-radius</code> і <code>::after</code>, медіазапити для планшета і смартфона.</td></tr>
+                    <tr><td>JavaScript (ES6)</td><td>Робота з DOM і подіями, методи масивів (<code>filter</code>, <code>forEach</code>, <code>sort</code>), шаблонні рядки, побудова <code>conic-gradient</code> для діаграми.</td></tr>
+                    <tr><td>Web Storage API, JSON</td><td>Збереження записів у <code>localStorage</code>.</td></tr>
+                    <tr><td>Git, GitHub</td><td>Спільний репозиторій, окремі гілки <code>feature/css</code> і <code>feature/chart</code>, Pull Request.</td></tr>
+                    <tr><td>GitHub Pages</td><td>Розміщення живої сторінки.</td></tr>
+                </table>
+                <p>Сторонніх бібліотек і фреймворків у проєкті немає.</p>
+            </section>
+
+            <section id="team" class="block">
+                <h2>4. Склад команди</h2>
+                <table class="theory-table">
+                    <tr><th>№</th><th>Учасник</th><th>Група</th></tr>
+                    <tr><td>1</td><td>Захаров Олег</td><td>ІА-44</td></tr>
+                    <tr><td>2</td><td>Дорошенко Назар</td><td>ІА-44</td></tr>
+                    <tr><td>3</td><td>Буцик Богдан</td><td>ІА-44</td></tr>
+                </table>
+            </section>
+
+            <section id="roles" class="block">
+                <h2>5. Ролі</h2>
+                <table class="theory-table">
+                    <tr><th>Учасник</th><th>Роль</th><th>Файли</th></tr>
+                    <tr><td><a href="#role-1">Захаров Олег</a></td><td>Верстальник HTML, організатор репозиторію</td><td><code>index.html</code></td></tr>
+                    <tr><td><a href="#role-2">Дорошенко Назар</a></td><td>Дизайнер, розробник стилів CSS</td><td><code>style.css</code></td></tr>
+                    <tr><td><a href="#role-3">Буцик Богдан</a></td><td>JavaScript-розробник</td><td><code>script.js</code></td></tr>
+                </table>
+                <h3>Хронологія роботи в репозиторії</h3>
+                <table class="theory-table">
+                    <tr><th>Дата</th><th>Автор</th><th>Зміна</th></tr>
+                    <tr><td>15.12.2026</td><td>Захаров Олег</td><td>HTML розмітка (index.html)</td></tr>
+                    <tr><td>15.12.2026</td><td>Дорошенко Назар</td><td>Додано стилі CSS — Pull Request #1 з гілки <code>feature/css</code></td></tr>
+                    <tr><td>15.12.2026</td><td>Захаров Олег</td><td>Розмітка діаграми в index.html</td></tr>
+                    <tr><td>15.12.2026</td><td>Дорошенко Назар</td><td>Додано стилі до діаграми — Pull Request #2 з гілки <code>feature/chart</code></td></tr>
+                    <tr><td>16.12.2026</td><td>Буцик Богдан</td><td>Додано скрипт (script.js)</td></tr>
+                </table>
+            </section>
+
+            <section id="role-1" class="block">
+                <h2>5.1 Захаров Олег — HTML-розмітка, організація репозиторію</h2>
+                <ul>
+                    <li>створив спільний репозиторій на GitHub і додав до нього учасників;</li>
+                    <li>зверстав структуру сторінки: шапку, картки підсумків, форму додавання запису, блок історії з фільтрами, футер;</li>
+                    <li>додав розмітку блоку діаграми: контейнер <code>#chart</code>, легенду <code>#legend</code> і повідомлення про порожній стан;</li>
+                    <li>задав усім елементам, з якими працює скрипт, ідентифікатори (<code>#form</code>, <code>#balance</code>, <code>#list</code>, <code>#filter-type</code> тощо);</li>
+                    <li>об'єднував зміни учасників у гілці <code>main</code>.</li>
+                </ul>
+            </section>
+
+            <section id="role-2" class="block">
+                <h2>5.2 Дорошенко Назар — дизайн і CSS</h2>
+                <ul>
+                    <li>розробив оформлення: світлий фон, білі картки з тінню, синій акцентний колір, кольори для доходів (зелений) і витрат (червоний);</li>
+                    <li>розташував блоки через Flexbox і Grid;</li>
+                    <li>зробив кругову діаграму-«бублик» засобами CSS і стилі легенди;</li>
+                    <li>додав адаптивність для планшета (≤ 768 px) і смартфона (≤ 480 px);</li>
+                    <li>працював в окремих гілках <code>feature/css</code> і <code>feature/chart</code> і передавав зміни через Pull Request #1 і #2.</li>
+                </ul>
+                <div class="screens">
+                    <figure>
+                        <img src="images/team/chart.png" alt="Діаграма витрат за категоріями" class="screenshot">
+                        <figcaption>Рис. 2 — Діаграма витрат за категоріями</figcaption>
+                    </figure>
+                    <figure class="screen-narrow">
+                        <img src="images/team/mobile.png" alt="Сторінка на смартфоні" class="screenshot">
+                        <figcaption>Рис. 3 — Сторінка на смартфоні</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="role-3" class="block">
+                <h2>5.3 Буцик Богдан — JavaScript</h2>
+                <ul>
+                    <li>реалізував додавання записів з перевіркою полів і видалення з підтвердженням;</li>
+                    <li>зробив підрахунок доходів, витрат і балансу;</li>
+                    <li>написав виведення історії з фільтрами за типом і місяцем;</li>
+                    <li>побудував діаграму витрат за категоріями через <code>conic-gradient</code>;</li>
+                    <li>додав збереження даних у <code>localStorage</code>.</li>
+                </ul>
+                <div class="screens screens--two">
+                    <figure>
+                        <img src="images/team/filter.png" alt="Історія з фільтром" class="screenshot">
+                        <figcaption>Рис. 4 — Фільтр «Витрати» за грудень 2026</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/team/form.png" alt="Форма додавання запису" class="screenshot">
+                        <figcaption>Рис. 5 — Форма додавання запису</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="logic" class="block">
+                <h2>6. Опис бізнес-логіки</h2>
+                <h3>Основні сутності</h3>
+                <p><b>Запис (транзакція)</b> — одна операція користувача. Має унікальний ідентифікатор, назву, суму, тип (дохід або витрата), категорію і дату:</p>
+<pre><code>{
+    id: 1797600000000,          // Date.now() у момент створення
+    title: "Обід у їдальні",
+    amount: 95,
+    type: "expense",            // "income" — дохід, "expense" — витрата
+    category: "Їжа",            // Їжа, Транспорт, Навчання, Розваги, Інше
+    date: "2026-12-02"
+}</code></pre>
+
+                <h3>Правила</h3>
+                <ul>
+                    <li>Сума має бути додатним числом, назва не може бути порожньою; інакше запис не додається і користувач бачить попередження.</li>
+                    <li>Категорія має сенс лише для витрат: для доходу поле категорії блокується, а в історії запис позначається як «Дохід».</li>
+                    <li>Баланс = сума всіх доходів − сума всіх витрат.</li>
+                    <li>Діаграма будується лише з витрат: для кожної категорії рахується її частка у відсотках від усіх витрат.</li>
+                    <li>Історія показує записи від новіших до старіших; фільтри за типом і місяцем можна поєднувати.</li>
+                    <li>Видалення відбувається лише після підтвердження.</li>
+                    <li>Після будь-якої зміни дані зберігаються в браузері і оновлюються підсумки, діаграма та історія.</li>
+                </ul>
+
+                <h3>Основний сценарій</h3>
+                <ol>
+                    <li>Користувач вводить назву, суму, обирає тип, категорію і дату та натискає «Додати».</li>
+                    <li>Застосунок перевіряє дані, створює запис і зберігає його.</li>
+                    <li>Картки балансу, діаграма і список історії оновлюються.</li>
+                    <li>Користувач аналізує витрати за діаграмою і, за потреби, переглядає історію за конкретний місяць.</li>
+                    <li>Помилковий запис користувач видаляє, підтвердивши дію.</li>
+                </ol>
+            </section>
+
+            <section id="use-case" class="block">
+                <h2>7. Use-case діаграма</h2>
+                <figure>
+                    <img src="images/team/use-case.svg" alt="Use-case діаграма трекера витрат" class="screenshot">
+                    <figcaption>Рис. 6 — Use-case діаграма системи «Трекер витрат»</figcaption>
+                </figure>
+                <table class="theory-table">
+                    <tr><th>Прецедент</th><th>Опис</th></tr>
+                    <tr><td>Додати запис</td><td>Створення доходу або витрати; завжди включає збереження даних. Для витрат розширюється вибором категорії.</td></tr>
+                    <tr><td>Видалити запис</td><td>Включає підтвердження видалення і збереження даних.</td></tr>
+                    <tr><td>Переглянути баланс</td><td>Картки з балансом, сумою доходів і сумою витрат.</td></tr>
+                    <tr><td>Переглянути діаграму витрат</td><td>Частка кожної категорії у витратах.</td></tr>
+                    <tr><td>Переглянути історію</td><td>Список записів; може розширюватися фільтрами за типом і за місяцем.</td></tr>
+                </table>
+            </section>
+
+            <section id="requirements" class="block">
+                <h2>8. Функціональні та нефункціональні вимоги</h2>
+                <h3>Функціональні вимоги</h3>
+                <table class="theory-table">
+                    <tr><th>№</th><th>Вимога</th></tr>
+                    <tr><td>ФВ-1</td><td>Користувач може додати запис із назвою, сумою, типом, категорією і датою.</td></tr>
+                    <tr><td>ФВ-2</td><td>Застосунок не дозволяє додати запис з порожньою назвою або сумою, меншою чи рівною нулю.</td></tr>
+                    <tr><td>ФВ-3</td><td>Застосунок показує баланс, загальну суму доходів і загальну суму витрат.</td></tr>
+                    <tr><td>ФВ-4</td><td>Застосунок будує кругову діаграму витрат за категоріями з легендою (відсоток і сума).</td></tr>
+                    <tr><td>ФВ-5</td><td>Користувач бачить історію записів, відсортовану від нових до старих.</td></tr>
+                    <tr><td>ФВ-6</td><td>Користувач може відфільтрувати історію за типом і за місяцем та скинути фільтри.</td></tr>
+                    <tr><td>ФВ-7</td><td>Користувач може видалити запис після підтвердження.</td></tr>
+                    <tr><td>ФВ-8</td><td>Записи зберігаються після перезавантаження сторінки.</td></tr>
+                </table>
+                <h3>Нефункціональні вимоги</h3>
+                <table class="theory-table">
+                    <tr><th>№</th><th>Вимога</th></tr>
+                    <tr><td>НФВ-1</td><td>Застосунок працює в сучасних браузерах (Chrome, Firefox, Edge) без встановлення і без сервера.</td></tr>
+                    <tr><td>НФВ-2</td><td>Інтерфейс адаптивний: коректно відображається на ПК, планшеті і смартфоні (від 360 px), без горизонтальної прокрутки.</td></tr>
+                    <tr><td>НФВ-3</td><td>Підсумки, діаграма та історія оновлюються відразу після дії користувача, без перезавантаження сторінки.</td></tr>
+                    <tr><td>НФВ-4</td><td>Дані зберігаються лише в браузері користувача і нікуди не передаються.</td></tr>
+                    <tr><td>НФВ-5</td><td>Текст, введений користувачем, виводиться як текст (через <code>textContent</code>), а не як HTML.</td></tr>
+                    <tr><td>НФВ-6</td><td>Інтерфейс українською мовою, суми у форматі «1 195 ₴», дати у форматі ДД.ММ.РРРР.</td></tr>
+                    <tr><td>НФВ-7</td><td>Проєкт не використовує сторонніх бібліотек.</td></tr>
+                </table>
+            </section>
+
+            <section id="files" class="block">
+                <h2>9. Файлова структура</h2>
+<pre><code>Team-Project-Web-2026/
+├── index.html   — розмітка сторінки: шапка, підсумки, форма, діаграма, історія, футер
+├── style.css    — стилі, діаграма-«бублик», адаптивність
+└── script.js    — логіка застосунку: дані, додавання, видалення, підсумки, фільтри, діаграма</code></pre>
+            </section>
+
+            <section id="modules" class="block">
+                <h2>10. Опис модулів кодової бази</h2>
+
+                <h3>index.html</h3>
+                <table class="theory-table">
+                    <tr><th>Блок</th><th>Елементи</th></tr>
+                    <tr><td>Підсумки (<code>.summary</code>)</td><td><code>#balance</code>, <code>#total-income</code>, <code>#total-expense</code></td></tr>
+                    <tr><td>Форма (<code>#form</code>)</td><td><code>#title</code>, <code>#amount</code>, <code>#type</code>, <code>#category</code>, <code>#date</code></td></tr>
+                    <tr><td>Діаграма</td><td><code>#chart</code>, <code>#legend</code>, <code>#chart-empty</code></td></tr>
+                    <tr><td>Історія</td><td><code>#filter-type</code>, <code>#filter-month</code>, <code>#reset-filters</code>, <code>#list</code>, <code>#list-empty</code></td></tr>
+                </table>
+
+                <h3>style.css</h3>
+                <table class="theory-table">
+                    <tr><th>Розділ</th><th>Що робить</th></tr>
+                    <tr><td>Загальні стилі, шапка</td><td>Скидання відступів, шрифт, фон, контейнер 1000 px.</td></tr>
+                    <tr><td>Картки балансу</td><td>Три картки в ряд на Flexbox, колір суми залежить від типу.</td></tr>
+                    <tr><td>Блоки, форма</td><td>Сітка з двох колонок на Grid, оформлення полів і кнопок.</td></tr>
+                    <tr><td>Діаграма</td><td>Круг 180×180 px; псевдоелемент <code>::after</code> вирізає середину; легенда з кольоровими точками.</td></tr>
+                    <tr><td>Список історії</td><td>Кольорова смужка зліва (зелена для доходів, червона для витрат), сума й кнопка видалення праворуч.</td></tr>
+                    <tr><td>Адаптивність</td><td>≤ 768 px — одна колонка, картки одна під одною; ≤ 480 px — фільтри переносяться.</td></tr>
+                </table>
+
+                <h3>script.js</h3>
+                <table class="theory-table">
+                    <tr><th>Функція / частина</th><th>Призначення</th></tr>
+                    <tr><td>Дані, <code>saveData()</code></td><td>Масив <code>transactions</code> читається з <code>localStorage</code> (<code>JSON.parse</code>) і записується туди після кожної зміни (<code>JSON.stringify</code>).</td></tr>
+                    <tr><td>Обробник <code>submit</code></td><td>Перевіряє поля, створює запис з <code>id = Date.now()</code>, зберігає, оновлює сторінку, очищає форму.</td></tr>
+                    <tr><td><code>deleteItem(id)</code></td><td>Після <code>confirm</code> видаляє запис через <code>filter</code>.</td></tr>
+                    <tr><td><code>formatMoney()</code>, <code>formatDate()</code></td><td>Форматування суми (<code>toLocaleString('uk-UA')</code> + «₴») і дати (ДД.ММ.РРРР).</td></tr>
+                    <tr><td><code>updateSummary()</code></td><td>Рахує доходи, витрати і баланс.</td></tr>
+                    <tr><td><code>renderList()</code></td><td>Фільтрує за типом і місяцем, сортує, створює елементи списку; назву вставляє через <code>textContent</code>.</td></tr>
+                    <tr><td><code>renderChart()</code></td><td>Сумує витрати за категоріями, рахує відсотки, будує рядок <code>conic-gradient</code> і легенду.</td></tr>
+                    <tr><td>Обробники фільтрів і типу</td><td>Перемальовують історію; для доходу блокують вибір категорії.</td></tr>
+                    <tr><td><code>updateAll()</code></td><td>Викликає <code>updateSummary()</code>, <code>renderList()</code> і <code>renderChart()</code> — одна точка оновлення сторінки.</td></tr>
+                </table>
+
+                <h3>Ключовий фрагмент: побудова діаграми (script.js)</h3>
+<pre><code>// ===== Кругова діаграма через conic-gradient =====
+function renderChart() {
+    // рахуємо суму витрат по кожній категорії
+    const sums = {};
+    let total = 0;
+
+    transactions.forEach(function (t) {
+        if (t.type === &quot;expense&quot;) {
+            sums[t.category] = (sums[t.category] || 0) + t.amount;
+            total += t.amount;
+        }
+    });
+
+    legend.innerHTML = &quot;&quot;;
+
+    if (total === 0) {
+        chart.style.display = &quot;none&quot;;
+        chartEmpty.style.display = &quot;block&quot;;
+        return;
+    }
+
+    chart.style.display = &quot;block&quot;;
+    chartEmpty.style.display = &quot;none&quot;;
+
+    // будуємо рядок для conic-gradient
+    let gradientParts = [];
+    let start = 0;
+
+    for (let category in sums) {
+        const percent = (sums[category] / total) * 100;
+        const end = start + percent;
+        gradientParts.push(`${colors[category]} ${start}% ${end}%`);
+        start = end;
+
+        // легенда
+        const li = document.createElement(&quot;li&quot;);
+        li.innerHTML = `&lt;span class=&quot;dot&quot; style=&quot;background:${colors[category]}&quot;&gt;&lt;/span&gt;
+                        ${category} — ${Math.round(percent)}% (${formatMoney(sums[category])})`;
+        legend.appendChild(li);
+    }
+
+    chart.style.background = `conic-gradient(${gradientParts.join(&quot;, &quot;)})`;
+}</code></pre>
+
+                <h3>Повний код script.js</h3>
+<pre><code>// ===== Отримуємо елементи зі сторінки =====
+const form = document.getElementById(&quot;form&quot;);
+const titleInput = document.getElementById(&quot;title&quot;);
+const amountInput = document.getElementById(&quot;amount&quot;);
+const typeSelect = document.getElementById(&quot;type&quot;);
+const categorySelect = document.getElementById(&quot;category&quot;);
+const dateInput = document.getElementById(&quot;date&quot;);
+
+const balanceEl = document.getElementById(&quot;balance&quot;);
+const incomeEl = document.getElementById(&quot;total-income&quot;);
+const expenseEl = document.getElementById(&quot;total-expense&quot;);
+
+const list = document.getElementById(&quot;list&quot;);
+const listEmpty = document.getElementById(&quot;list-empty&quot;);
+
+const filterType = document.getElementById(&quot;filter-type&quot;);
+const filterMonth = document.getElementById(&quot;filter-month&quot;);
+const resetBtn = document.getElementById(&quot;reset-filters&quot;);
+
+const chart = document.getElementById(&quot;chart&quot;);
+const legend = document.getElementById(&quot;legend&quot;);
+const chartEmpty = document.getElementById(&quot;chart-empty&quot;);
+
+// кольори для категорій на діаграмі
+const colors = {
+    &quot;Їжа&quot;: &quot;#f39c12&quot;,
+    &quot;Транспорт&quot;: &quot;#3498db&quot;,
+    &quot;Навчання&quot;: &quot;#9b59b6&quot;,
+    &quot;Розваги&quot;: &quot;#e74c3c&quot;,
+    &quot;Інше&quot;: &quot;#95a5a6&quot;
+};
+
+// ===== Дані =====
+// беремо збережені записи з localStorage (або порожній масив)
+let transactions = JSON.parse(localStorage.getItem(&quot;transactions&quot;)) || [];
+
+function saveData() {
+    localStorage.setItem(&quot;transactions&quot;, JSON.stringify(transactions));
+}
+
+// за замовчуванням ставимо сьогоднішню дату
+dateInput.value = new Date().toISOString().slice(0, 10);
+
+// ===== Додавання запису =====
+form.addEventListener(&quot;submit&quot;, function (e) {
+    e.preventDefault();
+
+    const amount = parseFloat(amountInput.value);
+    if (!titleInput.value.trim() || isNaN(amount) || amount &lt;= 0) {
+        alert(&quot;Заповніть усі поля правильно&quot;);
+        return;
+    }
+
+    const newItem = {
+        id: Date.now(),
+        title: titleInput.value.trim(),
+        amount: amount,
+        type: typeSelect.value,
+        category: categorySelect.value,
+        date: dateInput.value
+    };
+
+    transactions.push(newItem);
+    saveData();
+    updateAll();
+
+    // очищаємо форму, але дату залишаємо
+    titleInput.value = &quot;&quot;;
+    amountInput.value = &quot;&quot;;
+});
+
+// ===== Видалення запису =====
+function deleteItem(id) {
+    if (!confirm(&quot;Видалити цей запис?&quot;)) return;
+
+    transactions = transactions.filter(function (t) {
+        return t.id !== id;
+    });
+    saveData();
+    updateAll();
+}
+
+// ===== Форматування =====
+function formatMoney(num) {
+    return num.toLocaleString(&quot;uk-UA&quot;, { maximumFractionDigits: 2 }) + &quot; ₴&quot;;
+}
+
+function formatDate(dateStr) {
+    const parts = dateStr.split(&quot;-&quot;);
+    return parts[2] + &quot;.&quot; + parts[1] + &quot;.&quot; + parts[0];
+}
+
+// ===== Підрахунок балансу =====
+function updateSummary() {
+    let income = 0;
+    let expense = 0;
+
+    transactions.forEach(function (t) {
+        if (t.type === &quot;income&quot;) {
+            income += t.amount;
+        } else {
+            expense += t.amount;
+        }
+    });
+
+    incomeEl.textContent = formatMoney(income);
+    expenseEl.textContent = formatMoney(expense);
+    balanceEl.textContent = formatMoney(income - expense);
+}
+
+// ===== Вивід списку з урахуванням фільтрів =====
+function renderList() {
+    let filtered = transactions.filter(function (t) {
+        const typeOk = filterType.value === &quot;all&quot; || t.type === filterType.value;
+        const monthOk = !filterMonth.value || t.date.startsWith(filterMonth.value);
+        return typeOk &amp;&amp; monthOk;
+    });
+
+    // нові записи зверху
+    filtered.sort(function (a, b) {
+        return b.date.localeCompare(a.date);
+    });
+
+    list.innerHTML = &quot;&quot;;
+
+    filtered.forEach(function (t) {
+        const li = document.createElement(&quot;li&quot;);
+        li.classList.add(t.type);
+
+        const sign = t.type === &quot;income&quot; ? &quot;+&quot; : &quot;−&quot;;
+        const categoryText = t.type === &quot;income&quot; ? &quot;Дохід&quot; : t.category;
+
+        li.innerHTML = `
+            &lt;div class=&quot;item-info&quot;&gt;
+                &lt;strong&gt;&lt;/strong&gt;&lt;br&gt;
+                &lt;small&gt;${categoryText} · ${formatDate(t.date)}&lt;/small&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;item-right&quot;&gt;
+                &lt;span class=&quot;item-amount&quot;&gt;${sign}${formatMoney(t.amount)}&lt;/span&gt;
+                &lt;button class=&quot;delete-btn&quot; title=&quot;Видалити&quot;&gt;✕&lt;/button&gt;
+            &lt;/div&gt;
+        `;
+        // назву вставляємо через textContent, щоб не можна було вставити HTML
+        li.querySelector(&quot;strong&quot;).textContent = t.title;
+        li.querySelector(&quot;.delete-btn&quot;).addEventListener(&quot;click&quot;, function () {
+            deleteItem(t.id);
+        });
+
+        list.appendChild(li);
+    });
+
+    listEmpty.style.display = filtered.length === 0 ? &quot;block&quot; : &quot;none&quot;;
+}
+
+// ===== Кругова діаграма через conic-gradient =====
+function renderChart() {
+    // рахуємо суму витрат по кожній категорії
+    const sums = {};
+    let total = 0;
+
+    transactions.forEach(function (t) {
+        if (t.type === &quot;expense&quot;) {
+            sums[t.category] = (sums[t.category] || 0) + t.amount;
+            total += t.amount;
+        }
+    });
+
+    legend.innerHTML = &quot;&quot;;
+
+    if (total === 0) {
+        chart.style.display = &quot;none&quot;;
+        chartEmpty.style.display = &quot;block&quot;;
+        return;
+    }
+
+    chart.style.display = &quot;block&quot;;
+    chartEmpty.style.display = &quot;none&quot;;
+
+    // будуємо рядок для conic-gradient
+    let gradientParts = [];
+    let start = 0;
+
+    for (let category in sums) {
+        const percent = (sums[category] / total) * 100;
+        const end = start + percent;
+        gradientParts.push(`${colors[category]} ${start}% ${end}%`);
+        start = end;
+
+        // легенда
+        const li = document.createElement(&quot;li&quot;);
+        li.innerHTML = `&lt;span class=&quot;dot&quot; style=&quot;background:${colors[category]}&quot;&gt;&lt;/span&gt;
+                        ${category} — ${Math.round(percent)}% (${formatMoney(sums[category])})`;
+        legend.appendChild(li);
+    }
+
+    chart.style.background = `conic-gradient(${gradientParts.join(&quot;, &quot;)})`;
+}
+
+// ===== Категорія потрібна лише для витрат =====
+typeSelect.addEventListener(&quot;change&quot;, function () {
+    categorySelect.disabled = typeSelect.value === &quot;income&quot;;
+});
+
+// ===== Фільтри =====
+filterType.addEventListener(&quot;change&quot;, renderList);
+filterMonth.addEventListener(&quot;change&quot;, renderList);
+
+resetBtn.addEventListener(&quot;click&quot;, function () {
+    filterType.value = &quot;all&quot;;
+    filterMonth.value = &quot;&quot;;
+    renderList();
+});
+
+// ===== Оновлення всього =====
+function updateAll() {
+    updateSummary();
+    renderList();
+    renderChart();
+}
+
+updateAll();</code></pre>
+            </section>
+
+            <section id="conclusions" class="block">
+                <h2>11. Висновки</h2>
+                <p>Команда №3 у складі Захарова Олега, Дорошенка Назара і Буцика Богдана створила WEB-застосунок «Трекер витрат» для обліку особистих доходів і витрат. Застосунок дозволяє додавати й видаляти записи, показує баланс, будує кругову діаграму витрат за категоріями, фільтрує історію за типом і місяцем та зберігає дані в локальному сховищі браузера.</p>
+                <p>Робота була розподілена за технологіями: HTML-розмітка, оформлення CSS і логіка на JavaScript. Зміни об'єднувались у спільному репозиторії GitHub, а стилі розроблялись в окремих гілках і додавались через Pull Request, що дозволило працювати паралельно. На практиці закріплено семантичну верстку, Flexbox і Grid, медіазапити, роботу з DOM і подіями, методи масивів, Web Storage API, формат JSON і командну роботу з Git.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Захаров Олег, група ІА-44, ФІОТ</p>
+    </footer>
+
+</body>
+</html>

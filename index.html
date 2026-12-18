@@ -29,8 +29,15 @@
         <a href="lab5.html" class="labs__item">Лабораторна робота №5</a>
         <a href="lab6.html" class="labs__item">Лабораторна робота №6</a>
         <a href="lab7.html" class="labs__item">Лабораторна робота №7</a>
-        <a href="lab8.html" class="labs__item labs__item--disabled">Лабораторна робота №8</a>
-        <a href="lab9.html" class="labs__item labs__item--disabled">Лабораторна робота №9</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №8</a>
+        <a href="#" class="labs__item labs__item--disabled">Лабораторна робота №9</a>
+    </nav>
+
+    <!-- Навігація по проєктах -->
+    <nav class="labs labs--projects" aria-label="Проєкти">
+        <a href="project-html.html" class="labs__item">Індивідуальний заліковий проєкт (HTML+CSS+JS)</a>
+        <a href="#" class="labs__item labs__item--disabled">Індивідуальний заліковий проєкт з використанням React</a>
+        <a href="team.html" class="labs__item">Командний проєкт</a>
     </nav>
 
     <div class="layout">
@@ -123,6 +130,19 @@
                     <img src="images/use-case.svg" alt="Use-case діаграма системи MODHUB" class="screenshot">
                     <figcaption>Рис. 1 — Use-case діаграма системи MODHUB</figcaption>
                 </figure>
+
+                <h3>Актори</h3>
+                <ul>
+                    <li><b>Гравець</b> — шукає моди (з фільтрацією за грою), переглядає інформацію про мод, завантажує його, оцінює та надсилає зворотний зв'язок.</li>
+                    <li><b>Автор</b> — має всі можливості гравця (зв'язок узагальнення) і додатково публікує власні моди.</li>
+                    <li><b>Модератор</b> — входить у систему та перевіряє нові моди перед появою в каталозі.</li>
+                </ul>
+
+                <h3>Зв'язки між варіантами використання</h3>
+                <ul>
+                    <li><b>«include»</b> — обов'язкова частина іншої дії: перед завантаженням мода завжди перевіряються вимоги й сумісність; оцінювання, публікація та перевірка мода потребують входу в систему.</li>
+                    <li><b>«extend»</b> — необов'язкове розширення: фільтрація за грою доповнює пошук, але пошук працює й без неї.</li>
+                </ul>
 
                 <h3>Функціональні вимоги</h3>
                 <ul>
@@ -445,7 +465,7 @@
             <!-- 4. Головна сторінка -->
             <section id="main-page" class="block">
                 <h2>Головна сторінка WEB-застосунку</h2>
-                <p>Жива сторінка: <a href="https://USERNAME.github.io/IS-4X_appWEB-PrizvyshcheImia-FIOT-2026/" target="_blank">USERNAME.github.io/IS-4X_appWEB-PrizvyshcheImia-FIOT-2026</a></p>
+                <p>Жива сторінка: <a href="https://USERNAME.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026/" target="_blank">USERNAME.github.io/IA-44_appWEB-ZakharovOleh-FIOT-2026</a></p>
                 <figure>
                     <img src="images/main-page.png" alt="Скриншот головної сторінки MODHUB" class="screenshot">
                     <figcaption>Рис. 5 — Головна сторінка WEB-застосунку MODHUB</figcaption>

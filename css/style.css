@@ -105,6 +105,12 @@ code {
     pointer-events: none;
 }
 
+/* ===== Кнопки проєктів (під кнопками лабораторних) ===== */
+.labs--projects {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 8px;
+}
+
 /* ===== Основна сітка ===== */
 .layout {
     max-width: 1240px;
@@ -342,6 +348,10 @@ figcaption {
         grid-template-columns: repeat(5, 1fr);
     }
 
+    .labs--projects {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     .layout {
         grid-template-columns: 1fr;
     }
@@ -387,6 +397,10 @@ figcaption {
         flex: 0 0 120px;
         min-height: 48px;
         scroll-snap-align: start;
+    }
+
+    .labs--projects .labs__item {
+        flex-basis: 190px;
     }
 
     .layout {
